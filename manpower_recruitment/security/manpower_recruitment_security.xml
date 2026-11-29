@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_manpower_recruitment" model="ir.module.category">
+        <field name="name">Manpower Recruitment</field>
+        <field name="description">Recruitment of incoming workers from abroad</field>
+        <field name="sequence">35</field>
+    </record>
+
+    <!-- Odoo 19: module categories are linked to res.groups through a privilege. -->
+    <record id="res_groups_privilege_manpower_recruitment" model="res.groups.privilege">
+        <field name="name">Manpower Recruitment</field>
+        <field name="sequence">35</field>
+        <field name="category_id" ref="module_category_manpower_recruitment"/>
+    </record>
+
+    <record id="manpower_recruitment_group_user" model="res.groups">
+        <field name="name">Recruitment User</field>
+        <field name="sequence">10</field>
+        <field name="privilege_id" ref="res_groups_privilege_manpower_recruitment"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+
+    <record id="manpower_recruitment_group_manager" model="res.groups">
+        <field name="name">Recruitment Manager</field>
+        <field name="sequence">20</field>
+        <field name="privilege_id" ref="res_groups_privilege_manpower_recruitment"/>
+        <field name="implied_ids" eval="[(4, ref('manpower_recruitment_group_user'))]"/>
+    </record>
+    <record id="muqeem_import_company_rule" model="ir.rule">
+        <field name="name">Muqeem imports by company</field>
+        <field name="model_id" ref="model_manpower_muqeem_import"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="muqeem_line_company_rule" model="ir.rule">
+        <field name="name">Muqeem lines by company</field>
+        <field name="model_id" ref="model_manpower_muqeem_import_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>

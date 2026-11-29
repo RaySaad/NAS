@@ -1,0 +1,8 @@
+.o_form_view .manpower_payroll_amount_row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem;
+    > .o_field_widget { flex: 0 0 auto; min-width: 8rem; }
+    > span { flex: 0 0 auto; white-space: nowrap; }
+}

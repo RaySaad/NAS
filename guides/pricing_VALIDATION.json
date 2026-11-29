@@ -1,0 +1,16 @@
+{
+  "version": "19.0.0.2.0",
+  "date": "2026-11-29",
+  "author": "Fakhraddin A. Sa'ad",
+  "specification": "Naas Odoo Manpower Pricing Engine v1.0; 2026-11-29",
+  "tests": 27,
+  "failures": 0,
+  "errors": 0,
+  "workbook_cases": 14,
+  "local_database_modified": false,
+  "limitations": [
+    "Internal estimates only",
+    "No commercial approvals or quotations",
+    "Local visual acceptance pending"
+  ]
+}

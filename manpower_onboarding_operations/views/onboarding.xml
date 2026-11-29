@@ -1,0 +1,35 @@
+<odoo>
+ <record id="activity_list" model="ir.ui.view"><field name="name">onboarding.operations.list</field><field name="model">manpower.onboarding.activity</field><field name="arch" type="xml"><list create="0" delete="0" decoration-success="state == 'done'">
+ <header><button name="action_complete" type="object" string="Record Activity Result"/></header>
+ <field name="worker_name"/><field name="kind"/><field name="responsible_id"/><field name="company_id"/><field name="state"/><field name="medical_result" optional="hide"/><field name="completion_date"/>
+ </list></field></record>
+ <record id="activity_form" model="ir.ui.view"><field name="name">onboarding.operations.form</field><field name="model">manpower.onboarding.activity</field><field name="arch" type="xml"><form create="0" delete="0"><header>
+ <field name="can_update" invisible="1"/><button name="action_complete" type="object" string="Record Activity Result" class="oe_highlight" invisible="state == 'done' or not can_update"/><field name="state" widget="statusbar"/>
+ </header><sheet><group><group><field name="worker_name"/><field name="kind" readonly="1"/><field name="company_id"/>
+ <field name="responsible_id" groups="hr.group_hr_manager" domain="[('share','=',False)]" options="{'no_create':True}"/>
+ <field name="responsible_id" groups="!hr.group_hr_manager" readonly="1"/>
+ </group><group><field name="completion_date"/><field name="completed_by"/><field name="notes"/></group></group>
+ <group invisible="kind != 'medical'"><field name="medical_result"/><field name="medical_source"/><field name="medical_overridden"/></group>
+ <group invisible="kind != 'insurance'"><field name="insurance_number"/><field name="insurance_provider"/></group>
+ <group invisible="kind != 'iqama'"><field name="iqama_number"/><field name="iqama_expiry"/></group>
+ <group invisible="kind != 'sim'"><field name="mobile_number"/></group>
+ <group invisible="kind != 'bank'"><field name="iban"/><field name="bank_id" options="{'no_open':True}"/></group>
+ <field name="event_ids"><list create="0" delete="0"><field name="recorded_at"/><field name="actor_id"/><field name="result_date"/><field name="medical_result"/><field name="source"/><field name="notes"/><field name="evidence_name"/></list></field>
+ </sheet><chatter/></form></field></record>
+ <record id="result_form" model="ir.ui.view"><field name="name">onboarding.result.form</field><field name="model">manpower.activity.result</field><field name="arch" type="xml"><form><group><field name="kind" readonly="1"/><field name="completion_date"/><field name="reason"/><field name="evidence_name" invisible="1"/><field name="evidence" filename="evidence_name"/></group>
+ <p>Enter a separate result for each worker. Existing employee bank accounts and salary allocations are preserved.</p>
+ <field name="line_ids"><list editable="bottom" create="0" delete="0"><field name="activity_id" column_invisible="True"/><field name="worker_name"/>
+ <field name="medical_result" column_invisible="parent.kind != 'medical'" required="parent.kind == 'medical'"/>
+ <field name="insurance_number" column_invisible="parent.kind != 'insurance'"/><field name="insurance_provider" column_invisible="parent.kind != 'insurance'"/>
+ <field name="iqama_number" column_invisible="parent.kind != 'iqama'" required="parent.kind == 'iqama'"/><field name="iqama_expiry" column_invisible="parent.kind != 'iqama'" required="parent.kind == 'iqama'"/>
+ <field name="mobile_number" column_invisible="parent.kind != 'sim'" required="parent.kind == 'sim'"/>
+ <field name="iban" column_invisible="parent.kind != 'bank'" required="parent.kind == 'bank'"/><field name="bank_id" column_invisible="parent.kind != 'bank'" required="parent.kind == 'bank'" options="{'no_create':True,'no_open':True}"/>
+ <field name="reason"/></list></field><footer><button name="action_apply" type="object" string="Apply Results" class="oe_highlight"/><button special="cancel" string="Cancel"/></footer></form></field></record>
+ <record id="activities_action" model="ir.actions.act_window"><field name="name">Onboarding Activities</field><field name="res_model">manpower.onboarding.activity</field><field name="view_mode">list,form</field></record>
+ <record id="activities_action_list" model="ir.actions.act_window.view"><field name="sequence">1</field><field name="view_mode">list</field><field name="view_id" ref="activity_list"/><field name="act_window_id" ref="activities_action"/></record>
+ <record id="activities_action_form" model="ir.actions.act_window.view"><field name="sequence">2</field><field name="view_mode">form</field><field name="view_id" ref="activity_form"/><field name="act_window_id" ref="activities_action"/></record>
+ <record id="manpower_recruitment.onboarding_activities_menu" model="ir.ui.menu"><field name="action" ref="activities_action"/></record>
+ <record id="employee_iqama_expiry" model="ir.ui.view"><field name="name">employee.onboarding.iqama.expiry</field><field name="model">hr.employee</field><field name="inherit_id" ref="manpower_recruitment.employee_onboarding_form"/><field name="arch" type="xml"><xpath expr="//field[@name='onboarding_done']" position="after"><field name="manpower_iqama_expiry" readonly="1"/></xpath></field></record>
+ <menuitem id="menu_onboarding" name="Manpower Onboarding" sequence="66" groups="group_operator,hr.group_hr_manager,hr.group_hr_user"/>
+ <menuitem id="menu_activities" name="Onboarding Activities" parent="menu_onboarding" action="activities_action" sequence="10"/>
+ </odoo>

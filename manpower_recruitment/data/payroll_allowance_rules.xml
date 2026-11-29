@@ -1,0 +1,35 @@
+<odoo><data noupdate="1">
+<record id="salary_rule_manpower_food" model="hr.salary.rule">
+ <field name="name">Food Allowance</field><field name="code">MP_FOOD</field>
+ <field name="sequence">5</field><field name="category_id" ref="hr_payroll.ALW"/>
+ <field name="struct_id" ref="l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure"/>
+ <field name="condition_select">python</field>
+ <field name="condition_python">result = version.manpower_breakdown_enabled and version.wage_type == 'monthly' and version.manpower_food_allowance &gt; 0</field>
+ <field name="amount_select">code</field>
+ <field name="amount_python_compute">result = manpower_other_amount * version.manpower_food_allowance / version.l10n_sa_other_allowances
+result_qty = manpower_other_quantity
+result_rate = manpower_other_rate</field>
+</record>
+<record id="salary_rule_manpower_project" model="hr.salary.rule">
+ <field name="name">Project Allowance</field><field name="code">MP_PROJECT</field>
+ <field name="sequence">6</field><field name="category_id" ref="hr_payroll.ALW"/>
+ <field name="struct_id" ref="l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure"/>
+ <field name="condition_select">python</field>
+ <field name="condition_python">result = version.manpower_breakdown_enabled and version.wage_type == 'monthly' and version.manpower_project_allowance &gt; 0</field>
+ <field name="amount_select">code</field>
+ <field name="amount_python_compute">result = manpower_other_amount * version.manpower_project_allowance / version.l10n_sa_other_allowances
+result_qty = manpower_other_quantity
+result_rate = manpower_other_rate</field>
+</record>
+<record id="salary_rule_manpower_incentive" model="hr.salary.rule">
+ <field name="name">Incentive Allowance</field><field name="code">MP_INCENTIVE</field>
+ <field name="sequence">7</field><field name="category_id" ref="hr_payroll.ALW"/>
+ <field name="struct_id" ref="l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure"/>
+ <field name="condition_select">python</field>
+ <field name="condition_python">result = version.manpower_breakdown_enabled and version.wage_type == 'monthly' and version.manpower_incentive_allowance &gt; 0</field>
+ <field name="amount_select">code</field>
+ <field name="amount_python_compute">result = manpower_other_amount * version.manpower_incentive_allowance / version.l10n_sa_other_allowances
+result_qty = manpower_other_quantity
+result_rate = manpower_other_rate</field>
+</record>
+</data></odoo>

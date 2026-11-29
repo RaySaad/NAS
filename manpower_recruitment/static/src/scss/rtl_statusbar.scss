@@ -1,0 +1,81 @@
+// Incoming Worker statusbar: correct stage order in RTL languages.
+//
+// Odoo 19 renders status items in reversed DOM order and its standard
+// statusbar CSS uses row-reverse. In an RTL UI, Odoo already adds an
+// `.o_rtl` ancestor and flips the chevron geometry. We only need to
+// change the flex direction for this specific recruitment statusbar so
+// the first logical stage sits on the right and progression moves left.
+//
+// Do not let RTLCSS transform `row` back to `row-reverse`; the selector
+// itself is already RTL-only.
+
+/*!rtl:begin:ignore*/
+.o_rtl .o_manpower_recruitment_statusbar_header {
+    .o_field_statusbar > .o_statusbar_status {
+        flex-flow: row wrap-reverse !important;
+    }
+}
+/*!rtl:end:ignore*/
+
+
+// MOFA warning section. Keep Odoo's normal two-column group structure so the
+// separator/title renders correctly, while the field itself spans both columns.
+// The value is constrained to a readable width and preserves the line breaks
+// between individual warning messages.
+.o_mofa_warning_section {
+    width: 100% !important;
+
+    .o_mofa_warning_text {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        direction: inherit;
+        text-align: inherit;
+
+        > span,
+        .o_field_text,
+        .o_input,
+        textarea,
+        .form-control {
+            display: block !important;
+            width: 100% !important;
+            max-width: 760px !important;
+            white-space: pre-line !important;
+            overflow-wrap: break-word;
+            word-break: normal;
+            line-height: 1.55;
+        }
+    }
+}
+
+// This rule is already explicitly RTL-only. Do not allow Odoo/RTLCSS to swap
+// margin-left and margin-right a second time; that was what kept moving the
+// Arabic warning paragraph toward the middle/left of the form.
+/*!rtl:begin:ignore*/
+.o_rtl .o_mofa_warning_section .o_mofa_warning_text {
+    direction: rtl !important;
+    text-align: right !important;
+
+    > span,
+    .o_field_text,
+    .o_input,
+    textarea,
+    .form-control {
+        direction: rtl !important;
+        text-align: right !important;
+        margin-left: auto !important;
+        margin-right: 0 !important;
+    }
+}
+/*!rtl:end:ignore*/
+
+// LTR stays naturally anchored to the left.
+.o_mofa_warning_section .o_mofa_warning_text {
+    > span,
+    .o_field_text,
+    .o_input,
+    textarea,
+    .form-control {
+        margin-right: auto;
+    }
+}

@@ -1,0 +1,106 @@
+<odoo>
+ <record id="employee_recruitment_payroll_form" model="ir.ui.view">
+  <field name="name">employee.recruitment.payroll.form</field><field name="model">hr.employee</field>
+  <field name="inherit_id" ref="l10n_sa_hr_payroll.hr_employee_view_form"/>
+  <field name="arch" type="xml">
+   <xpath expr="//div[@name='l10n_sa_remaining_annual_leave_balance']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_housing_allowance']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_transportation_allowance']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_other_allowances']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_iqama_annual_amount']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_medical_insurance_annual_amount']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_work_permit_annual_amount']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_number_of_days']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//field[@name='l10n_sa_other_allowances']" position="attributes">
+    <attribute name="readonly">manpower_breakdown_enabled</attribute>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_other_allowances']" position="after">
+    <field name="manpower_breakdown_enabled" invisible="1"/>
+    <separator string="Recruitment Allowance Breakdown" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_breakdown_enabled" string="Recruitment Terms Transferred" readonly="1" groups="hr_payroll.group_hr_payroll_user"/>
+    <div colspan="2" class="text-muted" invisible="manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user">Recruitment terms have not been transferred to this contract. These amounts are not included in payroll until transfer. Use Transfer Contract to Payroll on the approved recruitment record; existing contract values require HR review.</div>
+    <field name="manpower_food_allowance" readonly="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_project_allowance" readonly="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_incentive_allowance" readonly="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_other_allowance" readonly="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_total_package" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_duration_years" invisible="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_source_worker_id" invisible="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <div colspan="2" class="text-muted" invisible="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user">The Other Allowances total includes Food, Project, Incentive and Others. Each component appears separately on the monthly payslip.</div>
+   </xpath>
+  </field>
+ </record>
+ <record id="version_recruitment_payroll_form" model="ir.ui.view">
+  <field name="name">version.recruitment.payroll.form</field><field name="model">hr.version</field>
+  <field name="inherit_id" ref="l10n_sa_hr_payroll.hr_contract_template_view_form"/>
+  <field name="arch" type="xml">
+   <xpath expr="//div[@name='l10n_sa_housing_allowance']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_transportation_allowance']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_other_allowances']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_iqama_annual_amount']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_medical_insurance_annual_amount']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_work_permit_annual_amount']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//div[@name='l10n_sa_number_of_days']" position="attributes">
+    <attribute name="class" add="manpower_payroll_amount_row" separator=" "/>
+   </xpath>
+   <xpath expr="//field[@name='l10n_sa_other_allowances']" position="attributes"><attribute name="readonly">manpower_breakdown_enabled</attribute></xpath>
+   <xpath expr="//div[@name='l10n_sa_other_allowances']" position="after">
+    <field name="manpower_breakdown_enabled" invisible="1"/>
+    <separator string="Recruitment Allowance Breakdown" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_breakdown_enabled" string="Recruitment Terms Transferred" readonly="1" groups="hr_payroll.group_hr_payroll_user"/>
+    <div colspan="2" class="text-muted" invisible="manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user">Recruitment terms have not been transferred to this contract. These amounts are not included in payroll until transfer. Use Transfer Contract to Payroll on the approved recruitment record; existing contract values require HR review.</div>
+    <field name="manpower_food_allowance" readonly="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_project_allowance" readonly="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_incentive_allowance" readonly="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_other_allowance" readonly="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_total_package" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_duration_years" invisible="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="manpower_source_worker_id" invisible="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user"/>
+    <div colspan="2" class="text-muted" invisible="not manpower_breakdown_enabled" groups="hr_payroll.group_hr_payroll_user">The Other Allowances total includes Food, Project, Incentive and Others. Each component appears separately on the monthly payslip.</div>
+   </xpath>
+  </field>
+ </record>
+ <record id="worker_payroll_transfer_form" model="ir.ui.view">
+  <field name="name">worker.payroll.transfer.form</field><field name="model">manpower.incoming.worker</field>
+  <field name="inherit_id" ref="manpower_incoming_worker_view_form"/>
+  <field name="arch" type="xml">
+   <xpath expr="//header" position="inside">
+    <button name="action_transfer_payroll_contract" type="object" string="Transfer Contract to Payroll" groups="hr_payroll.group_hr_payroll_user" invisible="not contract_confirmed or not employee_id or payroll_version_id"/>
+    <button name="action_open_payroll_contract" type="object" string="Open Odoo Contract" groups="hr_payroll.group_hr_payroll_user" invisible="not payroll_version_id"/>
+   </xpath>
+   <xpath expr="//field[@name='contract_confirmed_at']" position="after">
+    <field name="payroll_version_id" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="payroll_transferred_at" widget="manpower_date" groups="hr_payroll.group_hr_payroll_user"/>
+    <field name="payroll_transferred_by_id" groups="hr_payroll.group_hr_payroll_user"/>
+   </xpath>
+  </field>
+ </record>
+</odoo>

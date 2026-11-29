@@ -1,0 +1,11 @@
+<odoo noupdate="1">
+    <record id="ir_cron_manpower_visa_expiry" model="ir.cron">
+        <field name="name">Manpower: Refresh Main Visa Status</field>
+        <field name="model_id" ref="model_manpower_main_visa"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_refresh_visa_states()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="user_id" ref="base.user_root"/>
+    </record>
+</odoo>

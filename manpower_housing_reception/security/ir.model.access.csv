@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+reception_hr,reception.hr,model_manpower_housing_reception,hr.group_hr_user,1,0,0,0
+reception_housing,reception.housing,model_manpower_housing_reception,manpower_workforce.group_manpower_housing_supervisor,1,0,0,0
+receive_hr,receive.hr,model_manpower_receive_worker,hr.group_hr_user,1,1,1,1
+receive_housing,receive.housing,model_manpower_receive_worker,manpower_workforce.group_manpower_housing_supervisor,1,1,1,1
+housing_recruitment,housing.recruitment,manpower_workforce.model_manpower_housing_location,manpower_recruitment.manpower_recruitment_group_user,1,0,0,0

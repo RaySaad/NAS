@@ -1,0 +1,152 @@
+<odoo>
+    <record id="manpower_incoming_worker_view_list" model="ir.ui.view">
+        <field name="name">manpower.incoming.worker.view.list</field>
+        <field name="model">manpower.incoming.worker</field>
+        <field name="arch" type="xml">
+            <list string="Incoming Workers" decoration-success="status == 'arrived'" decoration-muted="status in ('cancelled', 'visa_cancelled', 'replaced')" decoration-warning="status == 'no_show'">
+                <field name="name"/>
+                <field name="passport_number"/>
+                <field name="nationality_id"/>
+                <field name="job_title" optional="show"/>
+                <field name="individual_visa_number"/>
+                <field name="main_visa_id"/>
+                <field name="agency_id"/>
+                <field name="border_number" optional="hide"/>
+                <field name="arrival_date" optional="show" widget="manpower_date"/>
+                <field name="individual_visa_expiry_date" optional="show" widget="manpower_date"/>
+                <field name="contract_confirmed" optional="show"/>
+                <field name="status" widget="badge"/>
+                <field name="employee_id" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="manpower_incoming_worker_view_form" model="ir.ui.view">
+        <field name="name">manpower.incoming.worker.view.form</field>
+        <field name="model">manpower.incoming.worker</field>
+        <field name="arch" type="xml">
+            <form string="Incoming Worker">
+                <header class="o_manpower_recruitment_statusbar_header">
+                    <button name="action_confirm_arrival" type="object" string="Confirm Arrival" class="btn-primary" invisible="status != 'pending_arrival'"/>
+                    <button name="action_confirm_contract" type="object" string="Confirm Contract and Create Employee" class="btn-primary" groups="hr.group_hr_user" invisible="status != 'arrived' or contract_confirmed or employee_id"/>
+                    <button name="action_confirm_contract" type="object" string="Confirm Contract" groups="hr.group_hr_user" invisible="status != 'arrived' or contract_confirmed or not employee_id"/>
+                    <field name="contract_confirmed" invisible="1"/>
+                    <field name="status" widget="statusbar" statusbar_visible="pending_arrival,arrived"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="Worker Name"/></h1>
+                    </div>
+                    <group>
+                        <group string="Identity">
+                            <field name="passport_number"/>
+                            <field name="nationality_id"/>
+                            <field name="job_title"/>
+                        </group>
+                        <group string="Visa Assignment">
+                            <field name="main_visa_id"/>
+                            <field name="allocation_id" domain="[('main_visa_id', '=', main_visa_id)]" options="{'no_create': True}"/>
+                            <field name="visa_origin"/>
+                            <field name="individual_visa_number"/>
+                            <field name="visa_date" widget="manpower_date"/>
+                            <field name="individual_visa_expiry_date" widget="manpower_date"/>
+                            <field name="agency_id"/>
+                        </group>
+                    </group>
+                    <group string="Arrival">
+                        <group>
+                            <field name="border_number"/>
+                            <field name="arrival_date" widget="manpower_date"/>
+                        </group>
+                        <group>
+                            <field name="arrival_confirmed_by_id" readonly="1"/>
+                            <field name="employee_id" readonly="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Contract Details" groups="hr.group_hr_user">
+                            <p>Enter monthly amounts in SAR. The contract starts on the arrival date. Confirm the contract to create the employee.</p>
+                            <group>
+                                <group>
+                                    <field name="contract_duration_years" readonly="contract_confirmed"/>
+                                    <field name="contract_start_date" widget="manpower_date"/>
+                                    <field name="contract_end_date" widget="manpower_date"/>
+                                    <field name="contract_currency_id"/>
+                                    <field name="contract_confirmed"/>
+                                    <field name="contract_confirmed_by_id"/>
+                                    <field name="contract_confirmed_at" widget="manpower_date"/>
+                                </group>
+                                <group>
+                                    <field name="basic_salary" readonly="contract_confirmed"/>
+                                    <field name="food_allowance" readonly="contract_confirmed"/>
+                                    <field name="housing_allowance" readonly="contract_confirmed"/>
+                                    <field name="transportation_allowance" readonly="contract_confirmed"/>
+                                    <field name="project_allowance" readonly="contract_confirmed"/>
+                                    <field name="incentive_allowance" readonly="contract_confirmed"/>
+                                    <field name="other_allowance" readonly="contract_confirmed"/>
+                                    <field name="total_monthly_package"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Assignment History">
+                            <field name="assignment_ids" readonly="1">
+                                <list create="0" edit="0" delete="0">
+                                    <field name="main_visa_id"/>
+                                    <field name="agency_id"/>
+                                    <field name="date_from" widget="manpower_date"/>
+                                    <field name="date_to" widget="manpower_date"/>
+                                    <field name="reason"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notes">
+                            <field name="notes" placeholder="Internal notes..."/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="manpower_incoming_worker_view_search" model="ir.ui.view">
+        <field name="name">manpower.incoming.worker.view.search</field>
+        <field name="model">manpower.incoming.worker</field>
+        <field name="arch" type="xml">
+            <search string="Incoming Workers">
+                <field name="name"/>
+                <field name="passport_number"/>
+                <field name="individual_visa_number"/>
+                <field name="main_visa_id"/>
+                <field name="agency_id"/>
+                <filter string="Pending Arrival" name="pending_arrival" domain="[('status', '=', 'pending_arrival')]"/>
+                <filter string="Arrived" name="arrived" domain="[('status', '=', 'arrived')]"/>
+                <filter string="Awaiting Contract" name="awaiting_contract" domain="[('status', '=', 'arrived'), ('contract_confirmed', '=', False)]"/>
+                <filter string="Visa Expired Before Arrival" name="entry_expired" domain="[('status', '=', 'pending_arrival'), ('individual_visa_expiry_date', '&lt;', context_today().strftime('%Y-%m-%d'))]"/>
+                <filter string="Exceptions" name="exceptions" domain="[('status', 'in', ['cancelled', 'visa_cancelled', 'no_show', 'replaced'])]"/>
+                <group>
+                    <filter string="Status" name="group_status" context="{'group_by': 'status'}"/>
+                    <filter string="Main Visa" name="group_main_visa" context="{'group_by': 'main_visa_id'}"/>
+                    <filter string="Agency" name="group_agency" context="{'group_by': 'agency_id'}"/>
+                    <filter string="Nationality" name="group_nationality" context="{'group_by': 'nationality_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="manpower_incoming_worker_action" model="ir.actions.act_window">
+        <field name="name">Incoming Workers</field>
+        <field name="res_model">manpower.incoming.worker</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="manpower_incoming_worker_view_search"/>
+    </record>
+
+    <record id="manpower_incoming_worker_pending_action" model="ir.actions.act_window">
+        <field name="name">Pending Arrivals</field>
+        <field name="res_model">manpower.incoming.worker</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('status', '=', 'pending_arrival')]</field>
+        <field name="context">{'search_default_pending_arrival': 1}</field>
+    </record>
+</odoo>

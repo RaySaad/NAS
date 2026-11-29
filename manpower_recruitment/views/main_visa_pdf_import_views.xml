@@ -1,0 +1,53 @@
+<odoo>
+    <record id="main_visa_pdf_import_list" model="ir.ui.view">
+        <field name="name">main.visa.pdf.import.list</field><field name="model">manpower.main.visa.pdf.import</field>
+        <field name="arch" type="xml"><list string="Main Visa PDF Imports">
+            <field name="file_name"/><field name="visa_number"/><field name="state" widget="badge"/>
+            <field name="main_visa_id"/><field name="created_at" widget="manpower_date"/>
+        </list></field>
+    </record>
+    <record id="main_visa_pdf_import_form" model="ir.ui.view">
+        <field name="name">main.visa.pdf.import.form</field><field name="model">manpower.main.visa.pdf.import</field>
+        <field name="arch" type="xml"><form string="Main Visa PDF Import">
+            <header>
+                <button name="action_analyze" type="object" string="Analyze PDF" class="btn-primary" invisible="state != 'draft'"/>
+                <button name="action_create_main_visa" type="object" string="Create Main Visa" class="btn-primary" invisible="state != 'review' or source_mofa_id"/>
+                <button name="action_create_main_visa" type="object" string="Create Main Visa &amp; Match Allocations" class="btn-primary" invisible="state != 'review' or not source_mofa_id"/>
+                <button name="action_return_to_mofa" type="object" string="Return to MOFA Import" invisible="not source_mofa_id"/>
+                <button name="action_open_main_visa" type="object" string="Open Main Visa" invisible="state != 'done'"/>
+                <field name="state" widget="statusbar" statusbar_visible="draft,review,done"/>
+            </header>
+            <sheet>
+                <field name="source_mofa_id" invisible="1"/>
+                <div class="alert alert-info" invisible="not source_mofa_id">
+                    Review the authorized quantities, not the number of issued workers. Complete any missing missions, then confirm All Missions Included and Extracted Details Reviewed. Worker import remains a separate step.
+                </div>
+                <group><field name="file_name" invisible="1"/><field name="file_data" filename="file_name" readonly="state != 'draft'"/></group>
+                <p>Upload the original authorization PDF printed from MOFA. This import creates the Main Visa and allocation lines, not individual workers.</p>
+                <group invisible="state == 'draft'">
+                    <group><field name="visa_number" readonly="state == 'done'"/><field name="establishment_number" readonly="state == 'done'"/>
+                    <field name="existing_visa_id" invisible="not existing_visa_id"/></group>
+                    <group><field name="issue_date_hijri" widget="manpower_hijri" readonly="state == 'done'"/>
+                    <field name="issue_date" widget="manpower_date"/><field name="main_visa_id" invisible="state != 'done'"/></group>
+                </group>
+                <group invisible="state == 'draft'">
+                    <p>The PDF may be filtered to one mission. Leave All Missions Included unchecked unless the lines cover the complete authorization. Otherwise the Main Visa will require allocation review.</p>
+                    <field name="line_ids" nolabel="1" readonly="state == 'done'">
+                        <list editable="bottom"><field name="nationality_text"/><field name="nationality_id"/>
+                            <field name="job_title"/><field name="origin"/><field name="worker_count" sum="Total"/>
+                        </list>
+                    </field>
+                    <field name="full_allocation" readonly="state == 'done'"/>
+                    <field name="reviewed" readonly="state == 'done'"/>
+                    <field name="created_by_id" invisible="state != 'done'"/>
+                    <field name="created_at" widget="manpower_date" invisible="state != 'done'"/>
+                </group>
+            </sheet>
+            <chatter/>
+        </form></field>
+    </record>
+    <record id="main_visa_pdf_import_action" model="ir.actions.act_window">
+        <field name="name">Main Visa PDF Imports</field><field name="res_model">manpower.main.visa.pdf.import</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

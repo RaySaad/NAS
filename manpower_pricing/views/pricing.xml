@@ -1,0 +1,318 @@
+<odoo>
+  <record id="rate_list" model="ir.ui.view">
+    <field name="name">rate_list</field>
+    <field name="model">manpower.pricing.rate</field>
+    <field name="arch" type="xml">
+      <list>
+        <field name="name"/>
+        <field name="company_id"/>
+        <field name="effective_from"/>
+        <field name="effective_to"/>
+        <field name="state"/>
+      </list>
+    </field>
+  </record>
+  <record id="rate_form" model="ir.ui.view">
+    <field name="name">rate_form</field>
+    <field name="model">manpower.pricing.rate</field>
+    <field name="arch" type="xml">
+      <form>
+        <header>
+          <button name="action_load_reference_countries" type="object" string="Load Approved Country Schedule" invisible="state != 'draft'" groups="manpower_pricing.group_manager"/>
+          <button name="action_freeze" type="object" string="Freeze for Testing" class="oe_highlight" invisible="state != 'draft'" groups="manpower_pricing.group_manager"/>
+          <field name="state" widget="statusbar"/>
+        </header>
+        <sheet>
+          <div class="alert alert-warning" role="alert">Freeze a version to preserve its rates. Naas approved specification v1.0 is effective 29 November 2026. Internal testing only.</div>
+          <h1>
+            <field name="name" readonly="state != 'draft'"/>
+          </h1>
+          <group>
+            <field name="company_id" readonly="state != 'draft'"/>
+            <field name="effective_from" readonly="state != 'draft'"/>
+            <field name="effective_to" readonly="state != 'draft'"/>
+            <field name="source" readonly="state != 'draft'"/>
+            <field name="currency_id" invisible="1"/>
+          </group>
+          <notebook>
+            <page string="Monthly Rates">
+              <group>
+                <field name="visa_total" readonly="state != 'draft'"/>
+                <field name="salary_floor" readonly="state != 'draft'"/>
+                <field name="iqama" readonly="state != 'draft'"/>
+                <field name="hrdf" readonly="state != 'draft'"/>
+                <field name="medical" readonly="state != 'draft'"/>
+                <field name="insurance" readonly="state != 'draft'"/>
+                <field name="bank" readonly="state != 'draft'"/>
+                <field name="stamp" readonly="state != 'draft'"/>
+                <field name="linkage" readonly="state != 'draft'"/>
+                <field name="overhead" readonly="state != 'draft'"/>
+                <field name="driving_total" readonly="state != 'draft'"/>
+                <field name="driving_threshold" readonly="state != 'draft'"/>
+                <field name="driving_high" readonly="state != 'draft'"/>
+                <field name="gosi_percent" readonly="state != 'draft'"/>
+                <field name="saudization" readonly="state != 'draft'"/>
+                <field name="om_coverage" readonly="state != 'draft'"/>
+                <field name="om_commission" readonly="state != 'draft'"/>
+                <field name="default_ticket" readonly="state != 'draft'"/>
+                <field name="baladia" readonly="state != 'draft'"/>
+              </group>
+            </page>
+            <page string="Country Costs">
+              <field name="country_ids" readonly="state != 'draft'">
+                <list editable="bottom">
+                  <field name="country_id"/>
+                  <field name="ticket_total"/>
+                  <field name="recruitment_total"/>
+                  <field name="currency_id" column_invisible="True"/>
+                </list>
+              </field>
+            </page>
+          </notebook>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="profession_list" model="ir.ui.view">
+    <field name="name">profession_list</field>
+    <field name="model">manpower.pricing.profession</field>
+    <field name="arch" type="xml">
+      <list editable="bottom">
+        <field name="name"/>
+        <field name="company_id"/>
+        <field name="general_labor"/>
+        <field name="active"/>
+      </list>
+    </field>
+  </record>
+  <record id="worksheet_list" model="ir.ui.view">
+    <field name="name">worksheet_list</field>
+    <field name="model">manpower.pricing.worksheet</field>
+    <field name="arch" type="xml">
+      <list>
+        <field name="name"/>
+        <field name="company_id"/>
+        <field name="profession_id"/>
+        <field name="country_id"/>
+        <field name="request_type"/>
+        <field name="quantity"/>
+        <field name="months"/>
+        <field name="state"/>
+        <field name="unit_price"/>
+        <field name="currency_id" column_invisible="True"/>
+      </list>
+    </field>
+  </record>
+  <record id="worksheet_form" model="ir.ui.view">
+    <field name="name">worksheet_form</field>
+    <field name="model">manpower.pricing.worksheet</field>
+    <field name="arch" type="xml">
+      <form>
+        <header>
+          <button name="action_calculate" type="object" string="Calculate Test Estimate" class="oe_highlight"/>
+          <button name="action_reset_salary" type="object" string="Reset Salary Breakdown" confirm="Return to nationality-based food defaults and gross-led entry?" invisible="salary_mode != 'manual'"/>
+          <field name="state" widget="statusbar"/>
+        </header>
+        <sheet>
+          <div class="alert alert-warning" role="alert">INTERNAL TEST ONLY — Naas approved calculation rules v1.0. No customer quotation, invoice, employee update or commercial approval is created.</div>
+          <h1>
+            <field name="name"/>
+          </h1>
+          <group>
+            <field name="company_id"/>
+            <field name="calculation_date"/>
+            <field name="currency_id" invisible="1"/>
+            <field name="rate_id" domain="[('company_id','=',company_id),('state','=','frozen')]" options="{'no_create':True}"/>
+            <field name="tax_id" domain="[('company_id','=',company_id),('type_tax_use','=','sale'),('amount_type','=','percent'),('amount','=',15),('active','=',True)]" options="{'no_create':True}"/>
+          </group>
+          <notebook>
+            <page string="Requirement">
+              <group>
+                <field name="profession_id" domain="[('company_id','=',company_id)]" options="{'no_create':True}"/>
+                <field name="country_id"/>
+                <field name="request_type"/>
+                <field name="quantity"/>
+                <field name="months"/>
+              </group>
+            </page>
+            <page string="Salary Breakdown">
+              <group>
+                <field name="salary_mode" readonly="1" force_save="1"/>
+                <field name="gross_input" readonly="salary_mode == 'manual'"/>
+                <field name="basic_input"/>
+                <field name="food_input"/>
+                <field name="housing"/>
+                <field name="transport"/>
+                <field name="overtime"/>
+                <field name="hard_work"/>
+                <field name="other"/>
+              </group>
+              <group string="Calculated Salary">
+                <field name="gross"/>
+                <field name="basic"/>
+                <field name="food"/>
+              </group>
+              <p>Editing salary components switches to manual mode. Gross is their total. Reset Salary Breakdown restores nationality defaults. The pricing salary floor never updates payroll.</p>
+            </page>
+            <page string="Responsibilities and Options">
+              <group>
+                <field name="client_eos"/>
+                <field name="client_vacation"/>
+                <field name="client_ticket"/>
+                <field name="client_recruitment"/>
+                <field name="leave_days"/>
+                <field name="driving"/>
+                <field name="baladia"/>
+                <field name="saudization" readonly="request_type == 'om'"/>
+                <field name="insurance_tier"/>
+              </group>
+              <p>O&amp;M replaces ordinary Saudization. Transfer excludes ticket and recruitment. Insurance tier does not change price.</p>
+            </page>
+            <page string="Commercial Inputs">
+              <group>
+                <field name="profit" groups="manpower_pricing.group_manager"/>
+                <field name="discount" groups="manpower_pricing.group_manager"/>
+                <field name="profit" readonly="1" groups="!manpower_pricing.group_manager"/>
+                <field name="discount" readonly="1" groups="!manpower_pricing.group_manager"/>
+                <field name="manual_unit" invisible="request_type != 'lump'"/>
+                <field name="fee_adjustment" groups="manpower_pricing.group_manager"/>
+                <field name="fee_adjustment" readonly="1" groups="!manpower_pricing.group_manager"/>
+                <field name="adjustment_reason" groups="manpower_pricing.group_manager"/>
+                <field name="adjustment_reason" readonly="1" groups="!manpower_pricing.group_manager"/>
+                <field name="adjustment_user_id" readonly="1"/>
+                <field name="adjustment_date" readonly="1"/>
+              </group>
+            </page>
+            <page string="Latest Estimate">
+              <div invisible="state != 'draft'" class="alert alert-info" role="alert">Calculate after changing inputs. Previous calculations remain in History.</div>
+              <group invisible="state != 'calculated'">
+                <field name="unit_price"/>
+                <field name="monthly_total"/>
+                <field name="tax_total"/>
+                <field name="monthly_inclusive"/>
+                <field name="contract_total"/>
+                <field name="margin_percent"/>
+                <field name="last_run_id"/>
+              </group>
+              <field name="warnings" nolabel="1" invisible="state != 'calculated'"/>
+            </page>
+            <page string="History">
+              <field name="run_ids">
+                <list create="0" delete="0">
+                  <field name="name"/>
+                  <field name="create_date"/>
+                  <field name="create_uid"/>
+                  <field name="unit_price"/>
+                  <field name="monthly_total"/>
+                  <field name="currency_id" column_invisible="True"/>
+                </list>
+              </field>
+            </page>
+          </notebook>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="run_list" model="ir.ui.view">
+    <field name="name">run_list</field>
+    <field name="model">manpower.pricing.run</field>
+    <field name="arch" type="xml">
+      <list create="0" delete="0">
+        <field name="name"/>
+        <field name="company_id"/>
+        <field name="create_date"/>
+        <field name="create_uid"/>
+        <field name="unit_price"/>
+        <field name="monthly_total"/>
+        <field name="requires_approval"/>
+        <field name="currency_id" column_invisible="True"/>
+      </list>
+    </field>
+  </record>
+  <record id="run_form" model="ir.ui.view">
+    <field name="name">run_form</field>
+    <field name="model">manpower.pricing.run</field>
+    <field name="arch" type="xml">
+      <form create="0" edit="0" delete="0">
+        <sheet>
+          <div class="alert alert-warning" role="alert">Historical internal estimate — not an approved quotation. Values are preserved as calculated.</div>
+          <h1>
+            <field name="name"/>
+          </h1>
+          <group>
+            <field name="worksheet_id"/>
+            <field name="company_id"/>
+            <field name="rate_id"/>
+            <field name="create_date"/>
+            <field name="create_uid"/>
+            <field name="engine_version"/>
+            <field name="currency_id" invisible="1"/>
+          </group>
+          <field name="warnings" nolabel="1"/>
+          <notebook>
+            <page string="Totals">
+              <group>
+                <field name="unit_price"/>
+                <field name="monthly_total"/>
+                <field name="tax_total"/>
+                <field name="monthly_inclusive"/>
+                <field name="contract_total"/>
+                <field name="contract_inclusive"/>
+                <field name="estimated_cost"/>
+                <field name="profit_base"/>
+                <field name="markup"/>
+                <field name="raw_unit"/>
+                <field name="ceiling_adjustment"/>
+                <field name="effective_salary"/>
+                <field name="margin_percent"/>
+                <field name="requires_approval"/>
+              </group>
+            </page>
+            <page string="Cost Breakdown">
+              <field name="component_ids">
+                <list create="0" delete="0">
+                  <field name="code"/>
+                  <field name="category"/>
+                  <field name="basis"/>
+                  <field name="raw"/>
+                  <field name="system_amount"/>
+                  <field name="exclusion"/>
+                  <field name="effective_amount"/>
+                  <field name="currency_id" column_invisible="True"/>
+                </list>
+              </field>
+            </page>
+            <page string="Calculation Evidence" groups="base.group_no_one">
+              <field name="snapshot" nolabel="1"/>
+            </page>
+          </notebook>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="action_worksheets" model="ir.actions.act_window">
+    <field name="name">Test Worksheets</field>
+    <field name="res_model">manpower.pricing.worksheet</field>
+    <field name="view_mode">list,form</field>
+  </record>
+  <record id="action_rates" model="ir.actions.act_window">
+    <field name="name">Rate Versions</field>
+    <field name="res_model">manpower.pricing.rate</field>
+    <field name="view_mode">list,form</field>
+  </record>
+  <record id="action_professions" model="ir.actions.act_window">
+    <field name="name">Pricing Professions</field>
+    <field name="res_model">manpower.pricing.profession</field>
+    <field name="view_mode">list,form</field>
+  </record>
+  <record id="action_runs" model="ir.actions.act_window">
+    <field name="name">Calculation History</field>
+    <field name="res_model">manpower.pricing.run</field>
+    <field name="view_mode">list,form</field>
+  </record>
+  <menuitem id="menu_pricing" name="Manpower Pricing Lab" groups="group_tester" sequence="70"/>
+  <menuitem id="menu_worksheets" name="Test Worksheets" parent="menu_pricing" action="action_worksheets" sequence="0"/>
+  <menuitem id="menu_runs" name="Calculation History" parent="menu_pricing" action="action_runs" sequence="10"/>
+  <menuitem id="menu_rates" name="Rate Versions" parent="menu_pricing" action="action_rates" sequence="20"/>
+  <menuitem id="menu_professions" name="Pricing Professions" parent="menu_pricing" action="action_professions" sequence="30"/>
+</odoo>

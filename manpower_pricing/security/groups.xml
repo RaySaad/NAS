@@ -1,0 +1,8 @@
+<odoo>
+<record id="category_pricing" model="ir.module.category"><field name="name">Manpower Pricing</field></record>
+<record id="privilege_pricing" model="res.groups.privilege"><field name="name">Manpower Pricing Lab</field><field name="category_id" ref="category_pricing"/></record>
+<record id="group_tester" model="res.groups"><field name="name">Pricing Tester</field><field name="privilege_id" ref="privilege_pricing"/><field name="implied_ids" eval="[(4,ref('base.group_user'))]"/></record>
+<record id="group_manager" model="res.groups"><field name="name">Pricing Manager</field><field name="privilege_id" ref="privilege_pricing"/><field name="implied_ids" eval="[(4,ref('group_tester'))]"/></record>
+<record id="privilege_adjustment" model="res.groups.privilege"><field name="name">Manpower Salary Cap Exception</field><field name="category_id" ref="category_pricing"/></record>
+<record id="group_adjustment" model="res.groups"><field name="name">Pricing Adjustment Team</field><field name="privilege_id" ref="privilege_adjustment"/><field name="implied_ids" eval="[(4,ref('group_tester'))]"/></record>
+</odoo>

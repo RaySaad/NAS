@@ -1,0 +1,1198 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 19\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:25
+msgid "Pricing Manager permission is required."
+msgstr "يلزم توفر صلاحية مدير التسعير."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:395
+msgid ""
+"Internal test estimate using Naas approved v1.0 rules. No quotation, "
+"approval or invoice is created."
+msgstr ""
+"تقدير للاختبار الداخلي وفق قواعد ناس المعتمدة بالإصدار 1.0. لا يتم إنشاء عرض"
+" سعر أو اعتماد أو فاتورة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:437
+msgid "Calculation history cannot be edited."
+msgstr "لا يمكن تعديل سجل الحسابات."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:440
+msgid "Calculation history cannot be deleted."
+msgstr "لا يمكن حذف سجل الحسابات."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:107
+msgid "Frozen rate versions cannot change. Create a new version."
+msgstr "لا يمكن تعديل إصدار تكاليف مثبت. أنشئ إصدارًا جديدًا."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:109
+msgid "Use Freeze for Testing."
+msgstr "استخدم زر تثبيت الإصدار للاختبار."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:116
+msgid "Frozen rate versions cannot be deleted."
+msgstr "لا يمكن حذف إصدارات التكاليف المثبتة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:129
+msgid "Reference country rows can only be loaded into a draft."
+msgstr "يمكن تحميل سجلات الدول المرجعية في المسودة فقط."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:154
+msgid "Country costs on frozen rate versions cannot change."
+msgstr "لا يمكن تغيير تكاليف الدول في إصدار مثبت."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:159
+#: code:addons/manpower_pricing/models/pricing.py:167
+msgid "Only country cost inputs may be supplied."
+msgstr "يمكن إدخال بيانات تكلفة الدولة فقط."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:324
+#: code:addons/manpower_pricing/models/pricing.py:299
+msgid "Only worksheet inputs may be supplied."
+msgstr "يمكن إدخال مدخلات ورقة الحساب فقط."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:326
+#: code:addons/manpower_pricing/models/pricing.py:302
+msgid "Calculation results are system-generated."
+msgstr "ينشئ النظام نتائج الحساب تلقائيًا."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:340
+msgid "A worksheet with calculation history cannot change company."
+msgstr "لا يمكن تغيير شركة ورقة لها سجل حسابات."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:347
+msgid "Worksheets with calculation history cannot be deleted."
+msgstr "لا يمكن حذف أوراق لها سجل حسابات."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:360
+msgid "Freeze the selected rate version for testing first."
+msgstr "ثبت إصدار التكاليف المحدد للاختبار أولًا."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:362
+msgid "The worksheet, profession and rates must belong to the same company."
+msgstr "يجب أن تتبع ورقة الحساب والمهنة والتكاليف الشركة نفسها."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:364
+msgid "Use an allowed SAR company."
+msgstr "استخدم شركة مسموحًا بها تتعامل بالريال السعودي."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:366
+msgid "Choose an active pricing profession."
+msgstr "اختر مهنة تسعير نشطة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:368
+msgid "The rate version does not cover the calculation date."
+msgstr "إصدار التكاليف لا يشمل تاريخ الحساب."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:373
+msgid "Salary components cannot be negative."
+msgstr "لا يجوز أن تكون مكونات الراتب سالبة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:378
+msgid "Select an active, price-excluded 15% sales VAT for this company."
+msgstr "اختر ضريبة مبيعات نشطة بنسبة 15% غير مشمولة في السعر لهذه الشركة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:397
+msgid "Country recruitment fee is 0.00 SAR. Review the cost breakdown."
+msgstr "رسوم الاستقدام للدولة تساوي 0.00 ريال. يرجى مراجعة تفاصيل التكلفة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:399
+msgid ""
+"Below-cost or negative-markup scenario: executive approval would be "
+"required. Phase 1 cannot approve it."
+msgstr ""
+"سيناريو دون التكلفة أو بربح سالب: يتطلب اعتماد الإدارة التنفيذية. لا تتضمن "
+"المرحلة الأولى هذا الاعتماد."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:433
+msgid "Use Calculate to generate pricing history."
+msgstr "استخدم زر الحساب لإنشاء سجل التسعير."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:87
+msgid "Phase 1 supports SAR companies only."
+msgstr "تدعم المرحلة الأولى الشركات التي تستخدم الريال السعودي فقط."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:89
+msgid "Rates must be finite and non-negative."
+msgstr "يجب أن تكون التكاليف أرقامًا صالحة وغير سالبة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:91
+msgid "GOSI percent cannot exceed 100."
+msgstr "لا يمكن أن تتجاوز نسبة التأمينات الاجتماعية 100."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:93
+msgid "The end date cannot precede the start date."
+msgstr "لا يمكن أن يسبق تاريخ النهاية تاريخ البداية."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:100
+msgid "Create a draft rate version first."
+msgstr "أنشئ إصدار تكاليف مسودة أولًا."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:181
+msgid "Country costs cannot be negative."
+msgstr "لا يجوز أن تكون تكاليف الدولة سالبة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:284
+msgid "Enter a reason for the fee adjustment or its removal."
+msgstr "أدخل سبب تعديل الرسوم أو إلغاء التعديل."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:293
+msgid "Only Pricing Managers can change profit and discount."
+msgstr "يمكن لمديري التسعير فقط تعديل الربح والخصم."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:307
+msgid "Adjustment audit fields are system-generated."
+msgstr "يتم تسجيل بيانات تدقيق التعديل تلقائيًا."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:371
+msgid ""
+"General Laborer gross salary is capped at SAR 800 for this nationality."
+msgstr "الحد الأقصى لإجمالي راتب العامل العام لهذه الجنسية هو 800 ريال."
+
+#. module: manpower_pricing
+#: model:ir.model,name:manpower_pricing.model_manpower_pricing_profession
+msgid "Pricing Profession"
+msgstr "مهنة التسعير"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_profession__name
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__name
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__name
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_profession__company_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__company_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_country__company_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__company_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__company_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_component__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_profession__general_labor
+msgid "General Laborer Salary Cap Applies"
+msgstr "يطبق حد راتب العامل العام"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_profession__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: manpower_pricing
+#: model:ir.model,name:manpower_pricing.model_manpower_pricing_rate
+msgid "Pricing Rate Version"
+msgstr "إصدار تكاليف التسعير"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__currency_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_country__currency_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__currency_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__currency_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_component__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__state
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_rate__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_rate__state__frozen
+msgid "Frozen for Testing"
+msgstr "مثبت للاختبار"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__effective_from
+msgid "Effective From"
+msgstr "ساري من"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__effective_to
+msgid "Effective To"
+msgstr "ساري حتى"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__source
+msgid "Source"
+msgstr "المرجع"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__country_ids
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.rate_form
+msgid "Country Costs"
+msgstr "تكاليف الدول"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__visa_total
+msgid "Visa or Transfer Total"
+msgstr "إجمالي التأشيرة أو نقل الكفالة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__salary_floor
+msgid "Salary Floor"
+msgstr "الحد الأدنى لراتب الحساب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__iqama
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__iqama
+msgid "Iqama"
+msgstr "الإقامة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__hrdf
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__hrdf
+msgid "HRDF"
+msgstr "رسوم الموارد البشرية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__medical
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__medical
+msgid "Medical"
+msgstr "الفحص الطبي"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__insurance
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__insurance
+msgid "Insurance"
+msgstr "التأمين"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__bank
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__bank
+msgid "Bank"
+msgstr "البنك"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__stamp
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__stamp
+msgid "Stamp"
+msgstr "الختم"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__linkage
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__linkage
+msgid "Linkage"
+msgstr "الربط"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__overhead
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__overhead
+msgid "Overhead"
+msgstr "التكاليف العامة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__driving_total
+msgid "Driving Total"
+msgstr "إجمالي تكلفة رخصة القيادة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__driving_threshold
+msgid "Driving Threshold"
+msgstr "حد راتب القيادة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__driving_high
+msgid "Driving Monthly Above Threshold"
+msgstr "تكلفة القيادة الشهرية فوق الحد"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__gosi_percent
+msgid "GOSI Percent"
+msgstr "نسبة التأمينات الاجتماعية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__saudization
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__saudization
+msgid "Saudization"
+msgstr "السعودة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__om_coverage
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__om_coverage
+msgid "O&M Coverage"
+msgstr "تغطية التشغيل والصيانة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__om_commission
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__om_commission
+msgid "O&M Commission"
+msgstr "عمولة التشغيل والصيانة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__baladia
+msgid "Baladia Monthly Cost"
+msgstr "تكلفة البطاقة البلدية الشهرية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_rate__default_ticket
+msgid "Default Flight Total"
+msgstr "إجمالي التذكرة الافتراضي"
+
+#. module: manpower_pricing
+#: model:ir.model,name:manpower_pricing.model_manpower_pricing_country
+msgid "Pricing Country Cost"
+msgstr "تكلفة الدولة للتسعير"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_country__rate_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__rate_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__rate_id
+msgid "Rate"
+msgstr "إصدار التكاليف"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_country__country_id
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__country_id
+msgid "Country"
+msgstr "الدولة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_country__ticket_total
+msgid "Ticket Total"
+msgstr "إجمالي التذكرة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_country__recruitment_total
+msgid "Recruitment Total"
+msgstr "إجمالي الاستقدام"
+
+#. module: manpower_pricing
+#: model:ir.model,name:manpower_pricing.model_manpower_pricing_worksheet
+msgid "Internal Pricing Worksheet"
+msgstr "ورقة تسعير داخلية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__calculation_date
+msgid "Calculation Date"
+msgstr "تاريخ الحساب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__profession_id
+msgid "Profession"
+msgstr "المهنة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__request_type
+msgid "Request Type"
+msgstr "نوع الطلب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__request_type__normal
+msgid "Normal"
+msgstr "عادي"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__request_type__om
+msgid "Operation and Maintenance"
+msgstr "تشغيل وصيانة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__request_type__transfer
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__transfer
+msgid "Sponsorship Transfer"
+msgstr "نقل كفالة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__request_type__lump
+msgid "Lump Sum"
+msgstr "مقطوع"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__quantity
+msgid "Workers"
+msgstr "عدد العمال"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__months
+msgid "Duration in Months"
+msgstr "المدة بالأشهر"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__salary_mode
+msgid "Salary Mode"
+msgstr "طريقة إدخال الراتب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__salary_mode__gross
+msgid "Gross Entry"
+msgstr "إدخال الراتب الإجمالي"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__salary_mode__manual
+msgid "Manual Breakdown"
+msgstr "تفصيل يدوي"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__gross_input
+msgid "Entered Gross Salary"
+msgstr "إجمالي الراتب المدخل"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__basic_input
+msgid "Manual Basic Salary"
+msgstr "الراتب الأساسي اليدوي"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__food_input
+msgid "Manual Food Allowance"
+msgstr "بدل الطعام اليدوي"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__housing
+msgid "Housing"
+msgstr "السكن"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__transport
+msgid "Transport"
+msgstr "النقل"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__overtime
+msgid "Overtime"
+msgstr "العمل الإضافي"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__hard_work
+msgid "Hard Work"
+msgstr "بدل العمل الشاق"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__other
+msgid "Other"
+msgstr "أخرى"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__gross
+msgid "Gross Salary"
+msgstr "إجمالي الراتب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__basic
+msgid "Basic Salary"
+msgstr "الراتب الأساسي"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__food
+msgid "Food Allowance"
+msgstr "بدل الطعام"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__leave_days
+msgid "Annual Leave Days"
+msgstr "أيام الإجازة السنوية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__driving
+msgid "Include Driving Licence"
+msgstr "إضافة رخصة القيادة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__baladia
+msgid "Include Baladia Health Card"
+msgstr "إضافة البطاقة الصحية البلدية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__fee_adjustment
+msgid "Authorized Monthly Fee Adjustment"
+msgstr "تعديل الرسوم الشهرية المصرح به"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__adjustment_reason
+msgid "Adjustment Reason"
+msgstr "سبب التعديل"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__adjustment_user_id
+msgid "Adjustment Recorded By"
+msgstr "مسجل التعديل"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__adjustment_date
+msgid "Adjustment Recorded On"
+msgstr "تاريخ تسجيل التعديل"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__saudization
+msgid "Include Ordinary Saudization"
+msgstr "إضافة السعودة العادية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__client_eos
+msgid "Client Bears EOS"
+msgstr "العميل يتحمل نهاية الخدمة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__client_vacation
+msgid "Client Bears Vacation"
+msgstr "العميل يتحمل الإجازة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__client_ticket
+msgid "Client Bears Ticket"
+msgstr "العميل يتحمل التذكرة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__client_recruitment
+msgid "Client Bears Recruitment"
+msgstr "العميل يتحمل الاستقدام"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__insurance_tier
+msgid "Insurance Tier — Informational"
+msgstr "فئة التأمين — للمعلومية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__insurance_tier__vip
+msgid "VIP"
+msgstr "VIP"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__insurance_tier__a
+msgid "A"
+msgstr "A"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__insurance_tier__b
+msgid "B"
+msgstr "B"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__insurance_tier__c
+msgid "C"
+msgstr "C"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__profit
+msgid "Profit Percent"
+msgstr "نسبة الربح"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__discount
+msgid "Discount Percent"
+msgstr "نسبة الخصم"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__manual_unit
+msgid "Lump Sum Monthly Unit Price"
+msgstr "السعر الشهري المقطوع للعامل"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__tax_id
+msgid "Sales VAT"
+msgstr "ضريبة القيمة المضافة للمبيعات"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__last_run_id
+msgid "Last Run"
+msgstr "آخر حساب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__run_ids
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_component__run_id
+msgid "Run"
+msgstr "الحساب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__state__draft
+msgid "Needs Calculation"
+msgstr "بحاجة إلى حساب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_worksheet__state__calculated
+msgid "Calculated — Test Only"
+msgstr "محسوب — للاختبار فقط"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__warnings
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__warnings
+msgid "Warnings"
+msgstr "تنبيهات"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__unit_price
+msgid "Unit Price"
+msgstr "سعر العامل"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__monthly_total
+msgid "Monthly Total"
+msgstr "الإجمالي الشهري"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__tax_total
+msgid "Tax Total"
+msgstr "إجمالي الضريبة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__monthly_inclusive
+msgid "Monthly Inclusive"
+msgstr "الإجمالي الشهري شامل الضريبة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__contract_total
+msgid "Contract Total"
+msgstr "إجمالي العقد"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_worksheet__margin_percent
+msgid "Margin Percent"
+msgstr "نسبة الهامش"
+
+#. module: manpower_pricing
+#: model:ir.model,name:manpower_pricing.model_manpower_pricing_immutable
+msgid "Immutable Pricing Result"
+msgstr "نتيجة تسعير محفوظة"
+
+#. module: manpower_pricing
+#: model:ir.model,name:manpower_pricing.model_manpower_pricing_run
+msgid "Pricing Calculation History"
+msgstr "سجل حسابات التسعير"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__worksheet_id
+msgid "Worksheet"
+msgstr "ورقة الحساب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__engine_version
+msgid "Engine Version"
+msgstr "إصدار محرك الحساب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__snapshot
+msgid "Snapshot"
+msgstr "البيانات المحفوظة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__component_ids
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_component__code
+msgid "Component"
+msgstr "البند"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__unit_price
+msgid "Monthly Unit Price Excluding VAT"
+msgstr "سعر العامل الشهري دون الضريبة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__monthly_total
+msgid "Monthly Line Excluding VAT"
+msgstr "إجمالي البند الشهري دون الضريبة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__tax_total
+msgid "Monthly Line VAT"
+msgstr "ضريبة البند الشهرية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__monthly_inclusive
+msgid "Monthly Line Including VAT"
+msgstr "إجمالي البند الشهري شامل الضريبة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__contract_total
+msgid "Contract Estimate Excluding VAT"
+msgstr "تقدير العقد دون الضريبة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__contract_inclusive
+msgid "Contract Estimate Including VAT"
+msgstr "تقدير العقد شامل الضريبة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__profit_base
+msgid "Profit Base"
+msgstr "أساس الربح"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__markup
+msgid "Calculated Markup Amount"
+msgstr "قيمة الربح المحسوبة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__raw_unit
+msgid "Raw Unit"
+msgstr "السعر قبل التقريب النهائي"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__estimated_cost
+msgid "Estimated Monthly Cost Per Worker"
+msgstr "التكلفة الشهرية التقديرية للعامل"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__effective_salary
+msgid "Effective Salary"
+msgstr "راتب الحساب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__ceiling_adjustment
+msgid "Ceiling Adjustment"
+msgstr "فرق التقريب للأعلى"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__margin_percent
+msgid "Estimated Margin Percent"
+msgstr "نسبة الهامش التقديرية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_run__requires_approval
+msgid "Would Require Executive Approval"
+msgstr "يتطلب اعتماد الإدارة التنفيذية"
+
+#. module: manpower_pricing
+#: model:ir.model,name:manpower_pricing.model_manpower_pricing_component
+msgid "Pricing Cost Component"
+msgstr "بند تكلفة التسعير"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__salary
+msgid "Effective Pricing Salary"
+msgstr "الراتب المستخدم للتسعير"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__visa
+msgid "Entry Visa"
+msgstr "تأشيرة الدخول"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__eos
+msgid "End of Service"
+msgstr "نهاية الخدمة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__vacation
+msgid "Vacation"
+msgstr "الإجازة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__ticket
+msgid "Flight Ticket"
+msgstr "تذكرة الطيران"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__driving
+msgid "Driving Licence"
+msgstr "رخصة القيادة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__gosi
+msgid "GOSI"
+msgstr "التأمينات الاجتماعية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__recruitment
+msgid "Recruitment"
+msgstr "الاستقدام"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__baladia
+msgid "Baladia Health Card"
+msgstr "البطاقة الصحية البلدية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__code__fee_adjustment
+msgid "Authorized Fee Adjustment"
+msgstr "تعديل الرسوم المصرح به"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_component__raw
+msgid "Before Rounding"
+msgstr "قبل التقريب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_component__system_amount
+msgid "Rounded System Amount"
+msgstr "قيمة النظام بعد التقريب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_component__effective_amount
+msgid "Effective Amount"
+msgstr "القيمة المطبقة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_component__category
+msgid "Category"
+msgstr "الفئة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__category__salary
+msgid "Salary"
+msgstr "الراتب"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__category__exempt
+msgid "Internal Statutory Category"
+msgstr "فئة التكاليف النظامية الداخلية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__category__operating
+msgid "Operating"
+msgstr "تشغيلية"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__category__after_profit
+msgid "Outside Markup Base"
+msgstr "خارج أساس الربح"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_component__exclusion
+msgid "Exclusion"
+msgstr "سبب الاستبعاد"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__exclusion__client
+msgid "Client Responsibility"
+msgstr "مسؤولية العميل"
+
+#. module: manpower_pricing
+#: model:ir.model.fields.selection,name:manpower_pricing.selection__manpower_pricing_component__exclusion__transfer
+msgid "Transfer Rule"
+msgstr "قاعدة نقل الكفالة"
+
+#. module: manpower_pricing
+#: model:ir.model.fields,field_description:manpower_pricing.field_manpower_pricing_component__basis
+msgid "Calculation Basis"
+msgstr "أساس الحساب"
+
+#. module: manpower_pricing
+#: model:ir.module.category,name:manpower_pricing.category_pricing
+msgid "Manpower Pricing"
+msgstr "تسعير القوى العاملة"
+
+#. module: manpower_pricing
+#: model:res.groups.privilege,name:manpower_pricing.privilege_pricing
+#: model:ir.ui.menu,name:manpower_pricing.menu_pricing
+msgid "Manpower Pricing Lab"
+msgstr "مختبر تسعير القوى العاملة"
+
+#. module: manpower_pricing
+#: model:res.groups,name:manpower_pricing.group_tester
+msgid "Pricing Tester"
+msgstr "مستخدم اختبار التسعير"
+
+#. module: manpower_pricing
+#: model:res.groups,name:manpower_pricing.group_manager
+msgid "Pricing Manager"
+msgstr "مدير التسعير"
+
+#. module: manpower_pricing
+#: model:res.groups.privilege,name:manpower_pricing.privilege_adjustment
+msgid "Manpower Salary Cap Exception"
+msgstr "استثناء حد الراتب للقوى العاملة"
+
+#. module: manpower_pricing
+#: model:res.groups,name:manpower_pricing.group_adjustment
+msgid "Pricing Adjustment Team"
+msgstr "فريق تعديل الأسعار"
+
+#. module: manpower_pricing
+#: model:ir.rule,name:manpower_pricing.company_profession
+#: model:ir.rule,name:manpower_pricing.company_rate
+#: model:ir.rule,name:manpower_pricing.company_country
+#: model:ir.rule,name:manpower_pricing.company_worksheet
+#: model:ir.rule,name:manpower_pricing.company_run
+#: model:ir.rule,name:manpower_pricing.company_component
+msgid "Pricing allowed companies"
+msgstr "الشركات المسموح بها للتسعير"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.rate_form
+msgid "Load Approved Country Schedule"
+msgstr "تحميل جدول الدول المعتمد"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.rate_form
+msgid "Freeze for Testing"
+msgstr "تثبيت الإصدار للاختبار"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.rate_form
+msgid ""
+"Freeze a version to preserve its rates. Naas approved specification v1.0 is "
+"effective 29 November 2026. Internal testing only."
+msgstr ""
+"ثبّت الإصدار للحفاظ على تكاليفه. مواصفات ناس المعتمدة بالإصدار 1.0 سارية من "
+"29 نوفمبر 2026. للاختبار الداخلي فقط."
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.rate_form
+msgid "Monthly Rates"
+msgstr "التكاليف الشهرية"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid "Calculate Test Estimate"
+msgstr "حساب تقدير تجريبي"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid "Reset Salary Breakdown"
+msgstr "إعادة ضبط تفصيل الراتب"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid "Return to nationality-based food defaults and gross-led entry?"
+msgstr "العودة إلى بدل الطعام الافتراضي حسب الجنسية وإدخال الراتب الإجمالي؟"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid ""
+"INTERNAL TEST ONLY — Naas approved calculation rules v1.0. No customer "
+"quotation, invoice, employee update or commercial approval is created."
+msgstr ""
+"للاختبار الداخلي فقط — قواعد حساب ناس المعتمدة بالإصدار 1.0. لا يتم إنشاء "
+"عرض سعر أو فاتورة أو تحديث موظف أو اعتماد تجاري."
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid "Requirement"
+msgstr "الاحتياج"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid "Salary Breakdown"
+msgstr "تفصيل الراتب"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid "Calculated Salary"
+msgstr "تفصيل الراتب المحسوب"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid ""
+"Editing salary components switches to manual mode. Gross is their total. "
+"Reset Salary Breakdown restores nationality defaults. The pricing salary "
+"floor never updates payroll."
+msgstr ""
+"يؤدي تعديل مكونات الراتب إلى الوضع اليدوي، ويكون الإجمالي مجموعها. تعيد "
+"إعادة ضبط تفصيل الراتب القيم الافتراضية للجنسية. الحد الأدنى لراتب التسعير "
+"لا يغير الرواتب الفعلية."
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid "Responsibilities and Options"
+msgstr "المسؤوليات والخيارات"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid ""
+"O&M replaces ordinary Saudization. Transfer excludes ticket and recruitment."
+" Insurance tier does not change price."
+msgstr ""
+"التشغيل والصيانة يحل محل السعودة العادية. نقل الكفالة يستبعد التذكرة "
+"والاستقدام. فئة التأمين لا تغير السعر."
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid "Commercial Inputs"
+msgstr "المدخلات التجارية"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid "Latest Estimate"
+msgstr "آخر تقدير"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid ""
+"Calculate after changing inputs. Previous calculations remain in History."
+msgstr "أعد الحساب بعد تعديل المدخلات. تبقى الحسابات السابقة في السجل."
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.worksheet_form
+msgid "History"
+msgstr "السجل"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.run_form
+msgid ""
+"Historical internal estimate — not an approved quotation. Values are "
+"preserved as calculated."
+msgstr "تقدير داخلي محفوظ وليس عرض سعر معتمدًا. القيم محفوظة كما حُسبت."
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.run_form
+msgid "Totals"
+msgstr "الإجماليات"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.run_form
+msgid "Cost Breakdown"
+msgstr "تفصيل التكاليف"
+
+#. module: manpower_pricing
+#: model_terms:ir.ui.view,arch_db:manpower_pricing.run_form
+msgid "Calculation Evidence"
+msgstr "تفاصيل الحساب المحفوظة"
+
+#. module: manpower_pricing
+#: model:ir.actions.act_window,name:manpower_pricing.action_worksheets
+#: model:ir.ui.menu,name:manpower_pricing.menu_worksheets
+msgid "Test Worksheets"
+msgstr "أوراق الاختبار"
+
+#. module: manpower_pricing
+#: model:ir.actions.act_window,name:manpower_pricing.action_rates
+#: model:ir.ui.menu,name:manpower_pricing.menu_rates
+msgid "Rate Versions"
+msgstr "إصدارات التكاليف"
+
+#. module: manpower_pricing
+#: model:ir.actions.act_window,name:manpower_pricing.action_professions
+#: model:ir.ui.menu,name:manpower_pricing.menu_professions
+msgid "Pricing Professions"
+msgstr "مهن التسعير"
+
+#. module: manpower_pricing
+#: model:ir.actions.act_window,name:manpower_pricing.action_runs
+#: model:ir.ui.menu,name:manpower_pricing.menu_runs
+msgid "Calculation History"
+msgstr "سجل الحسابات"
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:0
+msgid "Amounts must be finite numbers."
+msgstr "يجب أن تكون القيم أرقامًا صالحة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:0
+msgid "Unknown request type."
+msgstr "نوع الطلب غير معروف."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:0
+msgid "Quantity and duration must be positive whole numbers."
+msgstr "يجب أن يكون العدد والمدة أعدادًا صحيحة موجبة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:0
+msgid "Invalid salary breakdown."
+msgstr "تفصيل الراتب غير صالح."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:0
+msgid "Percentages must be between zero and 100."
+msgstr "يجب أن تكون النسب بين صفر و100."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:0
+msgid "Annual leave days must be between zero and 365."
+msgstr "يجب أن تكون أيام الإجازة السنوية بين صفر و365."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:0
+msgid "Adjusted cost base cannot be negative."
+msgstr "لا يجوز أن يكون أساس التكلفة بعد التعديل سالبًا."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:0
+msgid "The calculated unit price must be positive."
+msgstr "يجب أن يكون سعر العامل المحسوب موجبًا."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:0
+msgid "Costs cannot be negative."
+msgstr "لا يجوز أن تكون التكاليف سالبة."
+
+#. module: manpower_pricing
+#. odoo-python
+#: code:addons/manpower_pricing/models/pricing.py:0
+msgid "Enter a positive lump-sum monthly unit price."
+msgstr "أدخل سعرًا شهريًا مقطوعًا موجبًا للعامل."

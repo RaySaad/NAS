@@ -1,0 +1,36 @@
+// Long Muqeem notes occupy the entire form group in both full forms and dialogs.
+.o_muqeem_full_width {
+    width: 100%;
+    min-width: 0;
+
+    .o_muqeem_detail_text {
+        display: block;
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        text-align: start;
+        line-height: 1.6;
+
+        > span, textarea, .o_input {
+            width: 100%;
+            max-width: none;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            text-align: start;
+        }
+    }
+}
+
+/*!rtl:begin:ignore*/
+.o_rtl .o_muqeem_full_width .o_muqeem_detail_text {
+    direction: rtl;
+    text-align: right;
+
+    > span, textarea, .o_input {
+        direction: rtl;
+        text-align: right;
+    }
+}
+/*!rtl:end:ignore*/

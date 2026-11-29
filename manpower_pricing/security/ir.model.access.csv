@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_profession_tester,profession tester,model_manpower_pricing_profession,group_tester,1,0,0,0
+access_profession_manager,profession manager,model_manpower_pricing_profession,group_manager,1,1,1,1
+access_rate_tester,rate tester,model_manpower_pricing_rate,group_tester,1,0,0,0
+access_rate_manager,rate manager,model_manpower_pricing_rate,group_manager,1,1,1,1
+access_country_tester,country tester,model_manpower_pricing_country,group_tester,1,0,0,0
+access_country_manager,country manager,model_manpower_pricing_country,group_manager,1,1,1,1
+access_worksheet_tester,worksheet tester,model_manpower_pricing_worksheet,group_tester,1,1,1,1
+access_run_tester,run tester,model_manpower_pricing_run,group_tester,1,0,1,0
+access_component_tester,component tester,model_manpower_pricing_component,group_tester,1,0,1,0

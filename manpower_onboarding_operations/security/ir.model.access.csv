@@ -1,0 +1,16 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_activity_group_operator,activity,manpower_recruitment.model_manpower_onboarding_activity,group_operator,1,0,0,0
+access_activity_group_hr_manager,activity,manpower_recruitment.model_manpower_onboarding_activity,hr.group_hr_manager,1,0,0,0
+access_event_group_operator,event,model_manpower_onboarding_event,group_operator,1,0,0,0
+access_event_group_hr_manager,event,model_manpower_onboarding_event,hr.group_hr_manager,1,0,0,0
+access_result_group_operator,result,model_manpower_activity_result,group_operator,1,1,1,1
+access_result_group_hr_manager,result,model_manpower_activity_result,hr.group_hr_manager,1,1,1,1
+access_result_line_group_operator,result_line,model_manpower_activity_result_line,group_operator,1,1,1,1
+access_result_line_group_hr_manager,result_line,model_manpower_activity_result_line,hr.group_hr_manager,1,1,1,1
+access_event_hr,event.hr,model_manpower_onboarding_event,hr.group_hr_user,1,0,0,0
+access_referral_group_medical,referral,model_manpower_medical_referral,group_medical,1,1,1,0
+access_referral_group_hr_manager,referral,model_manpower_medical_referral,hr.group_hr_manager,1,1,1,0
+access_referral_line_group_medical,referral_line,model_manpower_medical_referral_line,group_medical,1,0,1,0
+access_referral_line_group_hr_manager,referral_line,model_manpower_medical_referral_line,hr.group_hr_manager,1,0,1,0
+access_clinic_settings_group_medical,clinic_settings,model_manpower_clinic_settings,group_medical,1,0,0,0
+access_clinic_settings_group_hr_manager,clinic_settings,model_manpower_clinic_settings,hr.group_hr_manager,1,1,1,0

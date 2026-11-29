@@ -1,0 +1,558 @@
+#
+msgid ""
+msgstr ""
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: manpower_workforce
+#: model:ir.actions.act_window,name:manpower_workforce.action_pool
+#: model:ir.ui.menu,name:manpower_workforce.menu_manpower_pool
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_pool_list
+msgid "Workforce Pool"
+msgstr "مجموعة العمالة"
+
+#. module: manpower_workforce
+#: model:ir.ui.menu,name:manpower_workforce.menu_manpower_root
+#: model:res.groups.privilege,name:manpower_workforce.privilege_manpower_operations
+msgid "Manpower Operations"
+msgstr "عمليات القوى العاملة"
+
+#. module: manpower_workforce
+#: model:ir.actions.act_window,name:manpower_workforce.action_housing
+#: model:ir.ui.menu,name:manpower_workforce.menu_manpower_housing
+msgid "Housing Locations"
+msgstr "مواقع السكن"
+
+#. module: manpower_workforce
+#: model:ir.actions.act_window,name:manpower_workforce.action_audits
+#: model:ir.ui.menu,name:manpower_workforce.menu_manpower_audit
+msgid "Daily Headcounts"
+msgstr "الجرد اليومي للعمالة"
+
+#. module: manpower_workforce
+#: model:ir.model,name:manpower_workforce.model_manpower_housing_audit
+msgid "Housing Daily Headcount"
+msgstr "الجرد اليومي للسكن"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_hr_employee__manpower_housing_id
+msgid "Housing Location"
+msgstr "موقع السكن"
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_audit_form
+msgid "Generate Headcount"
+msgstr "إنشاء كشف الجرد"
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_audit_form
+msgid "Confirm Audit"
+msgstr "اعتماد الجرد"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_hr_employee__manpower_willingness
+msgid "Work Willingness"
+msgstr "الرغبة في العمل"
+
+#. module: manpower_workforce
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__hr_employee__manpower_willingness__willing
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__manpower_housing_audit_line__snapshot_willingness__willing
+msgid "Willing to Work"
+msgstr "يرغب في العمل"
+
+#. module: manpower_workforce
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__hr_employee__manpower_willingness__refusing
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__manpower_housing_audit_line__snapshot_willingness__refusing
+msgid "Refusing to Work"
+msgstr "رافض للعمل"
+
+#. module: manpower_workforce
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__hr_employee__manpower_willingness__review
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__manpower_housing_audit_line__snapshot_willingness__review
+msgid "Under Review"
+msgstr "قيد المراجعة"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_hr_employee__manpower_hr_cleared
+msgid "HR Readiness Clearance"
+msgstr "اعتماد الجاهزية من الموارد البشرية"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_hr_employee__manpower_marketing_status
+msgid "Marketing Availability"
+msgstr "جاهزية التسويق"
+
+#. module: manpower_workforce
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__hr_employee__manpower_marketing_status__ready
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__manpower_housing_audit_line__snapshot_marketing__ready
+msgid "Ready for Marketing"
+msgstr "جاهز للتسويق"
+
+#. module: manpower_workforce
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__hr_employee__manpower_marketing_status__blocked
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__manpower_housing_audit_line__snapshot_marketing__blocked
+msgid "Not Ready"
+msgstr "غير جاهز"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_hr_employee__manpower_marketing_blockers
+msgid "Readiness Issues"
+msgstr "موانع الجاهزية"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__line_ids
+msgid "Headcount Lines"
+msgstr "بنود الجرد"
+
+#. module: manpower_workforce
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__manpower_housing_audit_line__presence__pending
+msgid "Not Checked"
+msgstr "لم يتم التحقق"
+
+#. module: manpower_workforce
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__manpower_housing_audit_line__presence__present
+msgid "Present"
+msgstr "حاضر"
+
+#. module: manpower_workforce
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__manpower_housing_audit_line__presence__absent
+msgid "Absent"
+msgstr "غائب"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit_line__became_willing
+msgid "Now Willing to Work"
+msgstr "أصبح راغبًا في العمل"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit_line__notes
+msgid "Observation / Absence Reason"
+msgstr "ملاحظة / سبب الغياب"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit_line__snapshot_name
+msgid "Worker at Audit Creation"
+msgstr "اسم العامل عند إنشاء الجرد"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_res_users__manpower_housing_ids
+#: model:ir.rule,name:manpower_workforce.rule_housing_supervisor
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_user_housing_assignments
+msgid "Assigned Housing Locations"
+msgstr "مواقع السكن المسندة"
+
+#. module: manpower_workforce
+#: model:res.groups,name:manpower_workforce.group_manpower_housing_supervisor
+msgid "Manpower Housing Supervisor"
+msgstr "مشرف سكن العمالة"
+
+#. module: manpower_workforce
+msgid "Expected"
+msgstr "متوقع"
+
+#. module: manpower_workforce
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__manpower_housing_audit__state__done
+msgid "Confirmed"
+msgstr "معتمد"
+
+#. module: manpower_workforce
+#: model:ir.model.fields.selection,name:manpower_workforce.selection__manpower_housing_audit__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_location__employee_ids
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_housing_form
+msgid "Residents"
+msgstr "المقيمون"
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:69
+#, python-format
+msgid ""
+"Worker confirmed willingness to work during housing review. Marketing "
+"eligibility: %(result)s. %(issues)s"
+msgstr ""
+"أكد العامل رغبته في العمل أثناء مراجعة السكن. حالة أهلية التسويق: "
+"%(result)s. %(issues)s"
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:75
+msgid "Only HR can approve worker readiness clearance."
+msgstr "يمكن للموارد البشرية فقط اعتماد جاهزية العامل."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:61
+msgid "Confirmed audits are immutable."
+msgstr "لا يمكن تعديل كشوف الجرد المعتمدة."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:41
+msgid "Worker has not confirmed willingness to work"
+msgstr "لم يؤكد العامل رغبته في العمل"
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:43
+msgid "HR onboarding/readiness clearance is missing"
+msgstr "اعتماد التهيئة أو الجاهزية من الموارد البشرية غير مكتمل"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__name
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_location__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_location__code
+msgid "Code"
+msgstr "الرمز"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__company_id
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit_line__company_id
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_location__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_location__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__audit_date
+msgid "Audit Date"
+msgstr "تاريخ الجرد"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__housing_id
+msgid "Housing"
+msgstr "السكن"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__supervisor_id
+msgid "Supervisor"
+msgstr "المشرف"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__expected_count
+msgid "Expected Count"
+msgstr "العدد المتوقع"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__present_count
+msgid "Present Count"
+msgstr "عدد الحاضرين"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__absent_count
+msgid "Absent Count"
+msgstr "عدد الغائبين"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit__notes
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_audit_form
+msgid "Headcount"
+msgstr "كشف الجرد"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit_line__employee_id
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit_line__audit_id
+msgid "Audit"
+msgstr "الجرد"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit_line__snapshot_willingness
+msgid "Snapshot Willingness"
+msgstr "الرغبة في العمل عند الجرد"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit_line__snapshot_marketing
+msgid "Snapshot Marketing"
+msgstr "جاهزية التسويق عند الجرد"
+
+#. module: manpower_workforce
+#: model:ir.model.fields,field_description:manpower_workforce.field_manpower_housing_audit_line__presence
+msgid "Presence"
+msgstr "الحضور"
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_user_housing_assignments
+msgid "Manpower Housing"
+msgstr "سكن العمالة"
+
+#. module: manpower_workforce
+#: model:ir.model,name:manpower_workforce.model_manpower_housing_location
+msgid "Manpower Housing Location"
+msgstr "موقع سكن العمالة"
+
+#. module: manpower_workforce
+#: model:ir.model,name:manpower_workforce.model_manpower_housing_audit_line
+msgid "Housing Headcount Line"
+msgstr "بند جرد السكن"
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:37
+msgid "Not classified as a manpower worker"
+msgstr "الموظف غير مصنف كعامل قوى عاملة"
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:39
+msgid "Employee record is inactive"
+msgstr "سجل الموظف غير نشط"
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:52
+msgid "Unsupported marketing status filter"
+msgstr "عامل تصفية حالة التسويق غير مدعوم"
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:60
+msgid "Housing supervisor or HR access required."
+msgstr "يلزم توفر صلاحية مشرف السكن أو الموارد البشرية."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:63
+msgid "Only manpower workers may use this action."
+msgstr "هذا الإجراء متاح لعمال القوى العاملة فقط."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:67
+msgid "This worker is not in your assigned housing."
+msgstr "هذا العامل ليس في السكن المسند إليك."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:78
+msgid "Only HR or Housing Supervisors can update willingness."
+msgstr "يمكن للموارد البشرية أو مشرفي السكن فقط تحديث الرغبة في العمل."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:80
+msgid "Only HR can change worker housing location in this release."
+msgstr "يمكن للموارد البشرية فقط تغيير موقع سكن العامل في هذا الإصدار."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:43
+msgid "Housing supervisor permissions required."
+msgstr "يلزم توفر صلاحيات مشرف السكن."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:46
+#: code:addons/manpower_workforce/models/housing.py:55
+msgid "You cannot audit a housing location not assigned to you."
+msgstr "لا يمكنك إجراء جرد لموقع سكن غير مسند إليك."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:53
+msgid "Select a housing location."
+msgstr "اختر موقع السكن."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:65
+msgid "Housing audits are retained for history."
+msgstr "يتم الاحتفاظ بكشوف جرد السكن كسجلات تاريخية ولا يمكن حذفها."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:71
+msgid "Only draft audits can be generated."
+msgstr "يمكن إنشاء بنود الجرد للكشوف المسودة فقط."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:73
+msgid "Audit already has lines; do not overwrite a headcount."
+msgstr "يحتوي كشف الجرد على بنود بالفعل؛ لا يمكن استبدالها."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:88
+msgid "Generate a draft headcount before confirmation."
+msgstr "أنشئ بنود كشف الجرد المسودة قبل الاعتماد."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:90
+msgid "Record a presence result for every worker."
+msgstr "سجل حالة الحضور لكل عامل."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:92
+msgid "Explain every recorded absence."
+msgstr "أدخل سببًا لكل حالة غياب مسجلة."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:95
+msgid "Only a physically present worker can confirm willingness."
+msgstr "يمكن تأكيد الرغبة في العمل للعامل الحاضر فعليًا فقط."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:98
+#, python-format
+msgid "Daily headcount confirmed: %(present)s present, %(absent)s absent."
+msgstr "تم اعتماد الجرد اليومي: %(present)s حاضر، %(absent)s غائب."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:120
+msgid "Confirmed audit lines cannot be changed."
+msgstr "لا يمكن تعديل بنود الجرد المعتمد."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:122
+msgid "Audit snapshots cannot be replaced."
+msgstr "لا يمكن استبدال بيانات العامل المحفوظة عند إنشاء الجرد."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:131
+msgid "Cannot add lines to a confirmed audit."
+msgstr "لا يمكن إضافة بنود إلى جرد معتمد."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:136
+msgid "Worker does not belong to the selected housing and company."
+msgstr "العامل لا يتبع السكن والشركة المحددين."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:141
+msgid "Confirmed audit lines cannot be deleted."
+msgstr "لا يمكن حذف بنود الجرد المعتمد."
+
+#. module: manpower_workforce
+#: model:ir.rule,name:manpower_workforce.rule_housing_company
+msgid "Housing company visibility"
+msgstr "عرض السكن حسب الشركة"
+
+#. module: manpower_workforce
+#: model:ir.rule,name:manpower_workforce.rule_audit_company
+msgid "Housing audit company visibility"
+msgstr "عرض جرد السكن حسب الشركة"
+
+#. module: manpower_workforce
+#: model:ir.rule,name:manpower_workforce.rule_audit_super
+msgid "Assigned Housing Audits"
+msgstr "كشوف جرد السكن المسندة"
+
+#. module: manpower_workforce
+#: model:ir.rule,name:manpower_workforce.rule_audit_line_super
+msgid "Assigned Audit Lines"
+msgstr "بنود الجرد المسندة"
+
+#. module: manpower_workforce
+#: model:ir.rule,name:manpower_workforce.rule_audit_line_company
+msgid "Audit Line Companies"
+msgstr "شركات بنود الجرد"
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_employee_form_manpower_workforce
+msgid "Manpower Workforce"
+msgstr "القوى العاملة"
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_employee_form_manpower_workforce
+msgid "Housing and Willingness"
+msgstr "السكن والرغبة في العمل"
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_employee_form_manpower_workforce
+msgid "Readiness"
+msgstr "الجاهزية"
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_employee_form_manpower_workforce
+msgid ""
+"Select an existing housing location in the worker's company. Create "
+"locations from Manpower Operations / Housing Locations."
+msgstr ""
+"اختر موقع سكن موجودًا ضمن شركة العامل. يمكنك إنشاء المواقع من عمليات القوى "
+"العاملة / مواقع السكن."
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_employee_form_manpower_workforce
+msgid ""
+"For workers without a Recruitment status. When a Recruitment status exists, "
+"its onboarding approval controls readiness; this checkbox cannot override "
+"it."
+msgstr ""
+"للعمال الذين ليست لديهم حالة استقدام. عند وجود حالة استقدام، يعتمد تحديد "
+"الجاهزية على اعتماد التهيئة في الاستقدام؛ ولا يمكن لهذا الخيار تجاوز ذلك "
+"الاعتماد."
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_employee_form_manpower_workforce
+msgid ""
+"Readiness for marketing is not a booking availability check. Leave, "
+"assignments and compliance checks are not included in this release."
+msgstr ""
+"جاهزية التسويق لا تعني التحقق من التوفر للحجز. لا يشمل هذا الإصدار التحقق من"
+" الإجازات والتكليفات ومتطلبات الامتثال."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:61
+#: code:addons/manpower_workforce/models/employee.py:78
+msgid "Supervisors must update willingness through a confirmed headcount."
+msgstr "يجب على المشرفين تحديث الرغبة في العمل من خلال كشف جرد معتمد."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/employee.py:92
+#: code:addons/manpower_workforce/models/employee.py:98
+msgid "Only a Settings administrator can assign supervisor housing."
+msgstr "يمكن لمسؤول الإعدادات فقط إسناد مواقع السكن إلى المشرفين."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:67
+#: code:addons/manpower_workforce/models/housing.py:50
+msgid "Housing must belong to an active allowed company."
+msgstr "يجب أن يتبع السكن شركة مسموحًا بها ومفعلة حاليًا."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:81
+msgid ""
+"Create a draft headcount, then use Generate Headcount and Confirm Audit."
+msgstr "أنشئ كشف جرد مسودة، ثم استخدم إنشاء كشف الجرد واعتماد الجرد."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:94
+msgid ""
+"Use the headcount actions; audit identity and status cannot be edited "
+"directly."
+msgstr "استخدم إجراءات الجرد؛ لا يمكن تعديل هوية الكشف وحالته مباشرة."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:97
+msgid "Housing cannot change after headcount lines are generated."
+msgstr "لا يمكن تغيير السكن بعد إنشاء بنود كشف الجرد."
+
+#. module: manpower_workforce
+#: code:addons/manpower_workforce/models/housing.py:175
+msgid "Use Generate Headcount to create worker snapshots."
+msgstr "استخدم إنشاء كشف الجرد لإنشاء بيانات العمال المحفوظة."
+
+#. module: manpower_workforce
+#: model:ir.rule,name:manpower_workforce.rule_housing_hr
+msgid "HR housing access"
+msgstr "صلاحية الموارد البشرية لمواقع السكن"
+
+#. module: manpower_workforce
+#: model:ir.rule,name:manpower_workforce.rule_audit_hr
+msgid "HR headcount access"
+msgstr "صلاحية الموارد البشرية لكشوف الجرد"
+
+#. module: manpower_workforce
+#: model:ir.rule,name:manpower_workforce.rule_audit_line_hr
+msgid "HR headcount line access"
+msgstr "صلاحية الموارد البشرية لبنود الجرد"
+
+#. module: manpower_workforce
+#: model_terms:ir.ui.view,arch_db:manpower_workforce.view_user_housing_assignments
+msgid "Select housing locations..."
+msgstr "اختر مواقع السكن..."

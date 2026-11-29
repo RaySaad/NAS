@@ -1,0 +1,2469 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * manpower_recruitment
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa__visa_state__active
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_recruitment_agency_view_search
+msgid "Active"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_recruitment_agency_view_form
+msgid "Address"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.ui.menu,name:manpower_recruitment.manpower_recruitment_agency_menu
+#: model:ir.actions.act_window,name:manpower_recruitment.manpower_recruitment_agency_action
+msgid "Agencies"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+msgid "Agency"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_recruitment_agency__agency_code
+msgid "Agency Code / License No."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.constraint,message:manpower_recruitment.constraint_manpower_recruitment_agency_agency_code_unique
+msgid "Agency Code / License No. must be unique."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_recruitment_agency_view_form
+msgid "Agency Name"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.constraint,message:manpower_recruitment.constraint_manpower_incoming_worker_passport_unique
+msgid "An Incoming Worker with this Passport Number already exists."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_recruitment_agency_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+msgid "Arrival"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__arrival_confirmed_by_id
+msgid "Arrival Confirmed By"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_arrival_date
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__arrival_date
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__arrival_date
+msgid "Arrival Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_incoming_worker__status__arrived
+msgid "Arrived"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__assigned_count
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__assigned_worker_count
+msgid "Assigned Workers"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.ui.menu,name:manpower_recruitment.manpower_worker_assignment_menu
+#: model:ir.actions.act_window,name:manpower_recruitment.manpower_worker_assignment_action
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_worker_assignment_view_list
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__assignment_ids
+msgid "Assignment History"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__agency_id
+msgid "Authorized Agency"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_border_number
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__border_number
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__border_number
+msgid "Border Number"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa__visa_state__cancelled
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_search
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_incoming_worker__status__cancelled
+msgid "Cancelled"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__completion_percent
+msgid "Completion %"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.ui.menu,name:manpower_recruitment.manpower_recruitment_menu_configuration
+msgid "Configuration"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+msgid "Confirm Arrival"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_recruitment_agency__partner_id
+msgid "Contact"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_recruitment_agency__contact_person
+msgid "Contact Person"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_recruitment_agency_view_search
+msgid "Country"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__destination
+msgid "Destination of Arrival"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__employee_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_activity__employee_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__employee_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__employee_id
+msgid "Employee"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+msgid "Exceptions"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_visa_allocation__gender__female
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa__gender__female
+msgid "Female"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_worker_assignment__date_from
+msgid "From Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__gender
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__gender
+msgid "Gender"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+msgid "Identity"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__worker_id
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__worker_id
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.hr_employee_view_form_manpower_recruitment
+#: model:ir.model,name:manpower_recruitment.model_manpower_incoming_worker
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_worker_assignment__worker_id
+msgid "Incoming Worker"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model,name:manpower_recruitment.model_manpower_worker_assignment
+msgid "Incoming Worker Assignment History"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__incoming_worker_count
+msgid "Incoming Worker Count"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__worker_ids
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_list
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model:ir.ui.menu,name:manpower_recruitment.manpower_incoming_worker_menu
+#: model:ir.actions.act_window,name:manpower_recruitment.manpower_incoming_worker_action
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_list
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__incoming_worker_ids
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__incoming_worker_ids
+#: code:addons/manpower_recruitment/models/main_visa.py:0
+#: code:addons/manpower_recruitment/models/hr_employee.py:0
+msgid "Incoming Workers"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__individual_visa_number
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__individual_visa_number
+msgid "Individual Visa Number"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.constraint,message:manpower_recruitment.constraint_manpower_incoming_worker_individual_visa_unique
+msgid "Individual Visa Number must be unique."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_worker_assignment__reason__initial
+msgid "Initial Assignment"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+msgid "Internal notes..."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__job_title
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__job_title
+msgid "Job Title"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model,name:manpower_recruitment.model_manpower_main_visa
+msgid "Main Recruitment Visa"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__main_visa_id
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__main_visa_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_worker_assignment__main_visa_id
+msgid "Main Visa"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__visa_number
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__visa_number
+msgid "Main Visa Number"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.constraint,message:manpower_recruitment.constraint_manpower_main_visa_visa_number_unique
+msgid "Main Visa Number must be unique."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.ui.menu,name:manpower_recruitment.manpower_main_visa_menu
+#: model:ir.actions.act_window,name:manpower_recruitment.manpower_main_visa_action
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_list
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_search
+msgid "Main Visas"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_visa_allocation__gender__male
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa__gender__male
+msgid "Male"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.module.category,name:manpower_recruitment.module_category_manpower_recruitment
+#: model:res.groups.privilege,name:manpower_recruitment.res_groups_privilege_manpower_recruitment
+#: model:ir.ui.menu,name:manpower_recruitment.manpower_recruitment_menu_root
+msgid "Manpower Recruitment"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_visa_allocation__religion__muslim
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa__religion__muslim
+msgid "Muslim"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_line__nationality_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__nationality_id
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__nationality_id
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__nationality_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__nationality_id
+msgid "Nationality"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_incoming_worker__status__no_show
+msgid "No Show"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_visa_allocation__religion__non_muslim
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa__religion__non_muslim
+msgid "Non-Muslim"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__notes
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__notes
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_worker_assignment__notes
+msgid "Notes"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__worker_count
+msgid "Number of Workers"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa.py:0
+msgid "Number of Workers must be greater than zero."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.ui.menu,name:manpower_recruitment.manpower_recruitment_menu_operations
+msgid "Operations"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__passport_number
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__passport_number
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__passport_number
+msgid "Passport Number"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/incoming_worker.py:0
+msgid "Passport Number is required."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_incoming_worker__status__pending_arrival
+msgid "Pending Arrival"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.ui.menu,name:manpower_recruitment.manpower_pending_arrival_menu
+#: model:ir.actions.act_window,name:manpower_recruitment.manpower_incoming_worker_pending_action
+msgid "Pending Arrivals"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+msgid "Progress"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_worker_assignment__reason
+msgid "Reason"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_worker_assignment__reason__reassignment
+msgid "Reassignment"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_recruitment_agency_view_list
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_recruitment_agency_view_search
+msgid "Recruitment Agencies"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_recruitment_agency_view_form
+#: model:ir.model,name:manpower_recruitment.model_manpower_recruitment_agency
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__agency_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_worker_assignment__agency_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__agency_id
+msgid "Recruitment Agency"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:res.groups,name:manpower_recruitment.manpower_recruitment_group_manager
+msgid "Recruitment Manager"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:res.groups,name:manpower_recruitment.manpower_recruitment_group_user
+msgid "Recruitment User"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.module.category,description:manpower_recruitment.module_category_manpower_recruitment
+msgid "Recruitment of incoming workers from abroad"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__religion
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__religion
+msgid "Religion"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__remaining_count
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__remaining_worker_count
+msgid "Remaining Workers"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_incoming_worker__status__replaced
+msgid "Replaced"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_activity__state
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__state
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_search
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__status
+msgid "Status"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_worker_assignment__date_to
+msgid "To Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+msgid "Visa Assignment"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__is_cancelled
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_incoming_worker__status__visa_cancelled
+msgid "Visa Cancelled"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__visa_date
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__visa_date
+msgid "Visa Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__issue_date
+msgid "Visa Issue Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__name
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__worker_name
+msgid "Worker Name"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_list
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_search
+#: model:ir.ui.menu,name:manpower_recruitment.manpower_mofa_import_menu
+#: model:ir.actions.act_window,name:manpower_recruitment.manpower_mofa_import_action
+msgid "MOFA PDF Imports"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model,name:manpower_recruitment.model_manpower_mofa_import
+msgid "MOFA Visa PDF Import"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model,name:manpower_recruitment.model_manpower_mofa_import_line
+msgid "MOFA Visa PDF Import Line"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__name
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__name
+msgid "Import Reference"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__pdf_file
+msgid "MOFA Visa Details PDF"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__file_name
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__file_name
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__file_name
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__pdf_filename
+msgid "File Name"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__detected_main_visa_number
+msgid "Detected Main Visa Number"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__detected_worker_count
+msgid "Detected Workers"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa_pdf_import__state__done
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__created_count
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_mofa_import_line__result_state__created
+msgid "Created"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__updated_count
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import_line__result__updated
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__updated_count
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_mofa_import_line__result_state__updated
+msgid "Updated"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__skipped_count
+msgid "Skipped"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__error_count
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__error_count
+msgid "Errors"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__warning_message
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+msgid "Warnings"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__imported_by_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__imported_by_id
+msgid "Imported By"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import__imported_at
+msgid "Imported At"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa_pdf_import__state__draft
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import__state__draft
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__state__draft
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa_pdf_import__state__draft
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import__state__draft
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import__state__draft
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_mofa_import__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_search
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_mofa_import__state__parsed
+msgid "Ready to Import"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_search
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_mofa_import__state__done
+msgid "Imported"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+msgid "Parse PDF"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+msgid "Import Workers"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+msgid "Source PDF"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+msgid "Import Summary"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__issued_visa_count
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+msgid "Issued Visas"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+msgid "Workers"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__agency_name
+msgid "Agency Name from MOFA"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__agency_match_type
+msgid "Agency Match"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__agency_match_score
+msgid "Match %"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_mofa_import_line__agency_match_type__exact
+msgid "Exact Match"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_mofa_import_line__agency_match_type__similar
+msgid "Similar Match - Review"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_mofa_import_line__agency_match_type__new
+msgid "New Agency"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__create_new_agency
+msgid "Create New Agency"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__existing_worker_id
+msgid "Existing Worker"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__worker_id
+msgid "Imported Worker"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__result
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__result
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__result
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__result_state
+msgid "Result"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__result_message
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__result_message_display
+msgid "Result Message"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_mofa_import_line__result_state__skipped
+msgid "Unchanged"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import_line__result__error
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_mofa_import_line__result_state__error
+msgid "Error"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+msgid "MOFA PDF Import"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/mofa_import.py:756
+#, python-format
+msgid ""
+"Agency \"%s\" is similar to \"%s\" (%.1f%%). Review the agency choice before"
+" importing."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/mofa_import.py:760
+#, python-format
+msgid ""
+"Agency \"%s\" was not found and will be created unless you select an "
+"existing agency."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/mofa_import.py:780
+#, python-format
+msgid ""
+"Main Visa %s was detected but no matching Main Visa record exists. Select "
+"the correct Main Visa before importing."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/mofa_import.py:0
+#, python-format
+msgid "MOFA PDF parsed successfully. %s issued worker(s) detected."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__file_data
+msgid "Muqeem Excel File"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__company_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__company_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_activity__company_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__company_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__company_id
+msgid "Company Id"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__import_date
+msgid "Import Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__confirmed_by_id
+msgid "Confirmed By"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__confirmed_at
+msgid "Confirmed At"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__state
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__state
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__state
+msgid "State"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import__state__preview
+msgid "Preview"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import__state__review
+msgid "Needs Review"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import__state__processed
+msgid "Processed"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__line_ids
+msgid "Import Lines"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__total_rows
+msgid "Total Rows"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__matched_count
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import_line__result__matched
+msgid "Matched"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__arrived_count
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import_line__result__arrived
+msgid "Already Arrived"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__unmatched_count
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import_line__result__unmatched
+msgid "Unmatched"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import__conflict_count
+msgid "Conflicts"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_line__import_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__import_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__import_id
+msgid "Import Id"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__row_number
+msgid "Excel Row"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__payload
+msgid "Payload"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__worker_snapshot
+msgid "Worker Snapshot"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__name
+msgid "Muqeem Name"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__nationality
+msgid "Muqeem Nationality"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__worker_name
+msgid "MOFA Name"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__warning
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__warning_display
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__warning
+msgid "Review Notes"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__applied
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__state__applied
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__applied
+msgid "Applied"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_muqeem_import_line__result__conflict
+msgid "Conflict"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_muqeem_import_line__source_details
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.muqeem_line_form
+msgid "Original Muqeem Row"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Muqeem imports are retained for audit and cannot be deleted."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Import lines are retained for audit."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "No Incoming Worker matches this passport."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Muqeem imports require HR Officer and Recruitment User access."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Switch to the import company before processing this batch."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "This file has already been analyzed."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Upload the original Muqeem .xlsx report."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Muqeem report analyzed. Review all rows before confirming the import."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Only open previews can be refreshed."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Analyze and review the report before confirming."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid ""
+"Muqeem confirmation completed. Unresolved rows remain available for review."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Import lines are managed by the importer."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid ""
+"Invalid row: check required values, ISO dates, formulas and duplicate "
+"passports or border numbers in the file."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Import audit fields are managed automatically."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid ""
+"Analyzed imports are immutable. Create a new batch for a corrected file."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid ""
+"Cannot read the report. Check the 16 Muqeem headers, Excel format and file "
+"size (10 MB maximum)."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid ""
+"Muqeem information updated. Import: %(batch)s; Border: %(border)s; Arrival: "
+"%(arrival)s; Employee: %(employee)s. Existing employees are retained."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid ""
+"Worker data changed since preview. Review the refreshed results and confirm "
+"again."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "More than one worker matches this passport."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Worker is archived or is not Pending Arrival / Arrived."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid ""
+"Nationality differs or is not recognized. Correct the source or worker, then"
+" refresh."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Gender differs from the Main Visa or is not recognized."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Border number conflicts with an existing worker record."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "The linked employee belongs to a different company."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "The linked employee has a different passport."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "The linked employee has a different nationality."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+#: code:addons/manpower_recruitment/models/muqeem_worker.py:0
+#: code:addons/manpower_recruitment/models/worker_contract.py:0
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+#: code:addons/manpower_recruitment/models/muqeem_worker.py:0
+msgid ""
+"An employee already has this passport. Resolve the employee link before "
+"confirming arrival."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid ""
+"Name difference: review MOFA Name and Muqeem Name. The worker name will be "
+"preserved."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_employer_number
+msgid "Muqeem Employer Number"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_gender
+msgid "Muqeem Gender"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_first_entry_date
+msgid "First Entry Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_entry_port
+msgid "Last Entry Port"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_visa_expiry_date
+msgid "Visa Expiry Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_exit_before_date
+msgid "Exit Before (Gregorian)"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_exit_before_hijri
+msgid "Exit Before (Hijri)"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_visa_type
+msgid "Visa Type"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_birth_date
+msgid "Date of Birth"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_muqeem_status
+msgid "Muqeem Status"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_worker.py:0
+#: model:ir.actions.act_window,name:manpower_recruitment.muqeem_import_action
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_import_count
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__muqeem_line_ids
+#: model:ir.ui.menu,name:manpower_recruitment.muqeem_import_menu
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.incoming_worker_muqeem_form
+msgid "Muqeem Imports"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_recruitment_status
+msgid "Recruitment Status"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__hr_employee__manpower_recruitment_status__new
+msgid "New"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_worker.py:0
+msgid "Only active Pending Arrival or Arrived workers can be confirmed."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa_pdf_import__state__review
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.muqeem_line_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.muqeem_line_form
+msgid "Review"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.muqeem_import_form
+msgid "Analyze Report"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.muqeem_import_form
+msgid "Confirm Import"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.muqeem_import_form
+msgid ""
+"Confirm eligible rows and create or update employees? Unresolved rows will "
+"remain for review."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.muqeem_import_form
+msgid "Refresh Matches"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.muqeem_import_form
+msgid "Results"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.muqeem_import_form
+msgid ""
+"Review name differences before confirming. Correct unmatched or conflicting "
+"worker data, then use Refresh Matches. For invalid source rows, upload a "
+"corrected file in a new batch."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.incoming_worker_muqeem_form
+msgid "Muqeem Information"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.employee_muqeem_form
+msgid "Recruitment Arrival"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model,name:manpower_recruitment.model_manpower_muqeem_import
+msgid "Muqeem Import"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model,name:manpower_recruitment.model_manpower_muqeem_import_line
+msgid "Muqeem Import Line"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__issue_date_hijri
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__issue_date_hijri
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__issue_date_hijri
+msgid "Visa Issue Date (Hijri)"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__allocation_ids
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__line_ids
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__allocation_ids
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+msgid "Visa Allocations"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__allocated_worker_count
+msgid "Total Allocated Workers"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__allocations_reviewed
+msgid "Allocations Reviewed"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_line__job_title
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__job_title
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__job_title
+msgid "Profession"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_line__origin
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__origin
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__origin
+msgid "Issuing Mission / Origin"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_line__worker_count
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__worker_count
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__worker_count
+msgid "Allocated Workers"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_visa_allocation__capacity_revision
+msgid "Capacity Revision"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model,name:manpower_recruitment.model_manpower_visa_allocation
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__allocation_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__allocation_id
+msgid "Visa Allocation"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__visa_origin
+msgid "MOFA Origin"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid ""
+"An allocation with linked workers cannot change identity. Review worker "
+"assignments first."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid "An allocation with linked workers cannot be deleted."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid "Enter a valid Umm al-Qura Hijri date as YYYY/MM/DD (1343–1500 AH)."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid "The Hijri and Gregorian issue dates do not represent the same day."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid ""
+"Add the full visa allocations with positive quantities before confirming."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid "Visa allocations reviewed and confirmed."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid ""
+"Allocation quantity must be positive and cannot be below its assigned "
+"workers."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid "Worker nationality and Main Visa must match the selected allocation."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid "The selected visa allocation has no remaining capacity."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid "The issue date is outside the supported Umm al-Qura calendar range."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_line__nationality_text
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__nationality_text
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__nationality_text
+msgid "Nationality from PDF"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__nationality_id
+msgid "Worker Nationality"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__source_job_title
+msgid "Profession from PDF"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__source_origin
+msgid "Origin from PDF"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_mofa_import_line__allocation_reviewed
+msgid "Allocation Reviewed"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/mofa_allocation.py:0
+msgid ""
+"Select the worker nationality and allocation, then mark Allocation Reviewed."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/mofa_allocation.py:0
+msgid ""
+"The allocation must belong to this Main Visa and match the worker "
+"nationality."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+#: code:addons/manpower_recruitment/models/mofa_allocation.py:0
+#: code:addons/manpower_recruitment/models/mofa_allocation.py:0
+msgid ""
+"The selected nationality conflicts with the nationality printed in the PDF."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/mofa_allocation.py:0
+msgid "Imported audit batches cannot be rematched."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/mofa_allocation.py:0
+msgid "Review and confirm the Main Visa allocations before importing workers."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+msgid "Confirm Allocations"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__issue_date
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+msgid "Visa Issue Date (Gregorian)"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+msgid ""
+"Enter the complete allocation by nationality, profession and issuing "
+"mission. A PDF filtered to one mission may not show the full allocation."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_search
+msgid "Allocations Need Review"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+msgid "Match Allocations"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/mofa_import.py:0
+msgid ""
+"An issued visa row could not be read safely. Check page %(page)s: %(error)s"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/mofa_import.py:0
+msgid ""
+"Existing worker nationality differs. Review and correct the worker before "
+"importing."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/migrations/19.0.3.1.0/post-migrate.py:0
+msgid ""
+"Legacy header values were retained as an initial allocation. Review the "
+"complete visa allocations before the next MOFA import."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_allocation.py:0
+msgid "Select a visa allocation for this worker."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__establishment_number
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__establishment_number
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__establishment_number
+msgid "Establishment Number (700)"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/muqeem_import.py:0
+msgid "Awaiting contract confirmation"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__expiry_date
+msgid "Main Visa Expiry Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__expiry_date_hijri
+msgid "Expiry Date (Hijri)"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa__visa_state
+msgid "Visa Status"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa__visa_state__expired
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_search
+msgid "Expired"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa__visa_state__completed
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_activity__state__done
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_search
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_main_visa__visa_state__completed
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_search
+msgid "Completed"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__individual_visa_expiry_date
+msgid "Individual Visa Expiry Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/visa_lifecycle.py:0
+msgid "Main Visa expiry cannot be before its issue date."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__contract_duration_years
+msgid "Contract Duration (Years)"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__contract_start_date
+msgid "Contract Start Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__contract_end_date
+msgid "Contract End Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__contract_currency_id
+msgid "Contract Currency"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__basic_salary
+msgid "Basic Salary"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:hr.salary.rule,name:manpower_recruitment.salary_rule_manpower_food
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_food_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_version__manpower_food_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__food_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__food_allowance
+msgid "Food Allowance"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__housing_allowance
+msgid "Housing Allowance"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__transportation_allowance
+msgid "Transportation Allowance"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:hr.salary.rule,name:manpower_recruitment.salary_rule_manpower_project
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_project_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_version__manpower_project_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__project_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__project_allowance
+msgid "Project Allowance"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:hr.salary.rule,name:manpower_recruitment.salary_rule_manpower_incentive
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_incentive_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_version__manpower_incentive_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__incentive_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__incentive_allowance
+msgid "Incentive Allowance"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_other_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_version__manpower_other_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__other_allowance
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__other_allowance
+msgid "Others"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_total_package
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_version__manpower_total_package
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__total_monthly_package
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__total_monthly_package
+msgid "Total Monthly Package"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__contract_confirmed
+msgid "Contract Confirmed"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__contract_confirmed_by_id
+msgid "Contract Confirmed By"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__contract_confirmed_at
+msgid "Contract Confirmation Time"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/worker_contract.py:0
+msgid "Only an HR Officer can confirm contract details."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/worker_contract.py:0
+msgid "Contract duration and salary amounts cannot be negative."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/worker_contract.py:0
+msgid "Use Confirm Contract to record contract approval."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/worker_contract.py:0
+msgid "Create the employee through Confirm Contract after arrival."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/worker_contract.py:0
+msgid "Confirmed contract terms cannot be changed here."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/worker_contract.py:0
+msgid "Confirm worker arrival before confirming the contract."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/worker_contract.py:0
+msgid ""
+"Enter a positive contract duration in years and a positive basic salary."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.muqeem_import_form
+msgid ""
+"Confirm arrival for eligible rows? New employees require contract "
+"confirmation. Unresolved rows will remain for review."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+msgid "Cancel Main Visa"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+msgid "Cancel this Main Visa? Existing worker records will be retained."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_main_visa_view_form
+msgid "Restore Main Visa"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+msgid "Confirm Contract and Create Employee"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+msgid "Confirm Contract"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+msgid "Contract Details"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_form
+msgid ""
+"Enter monthly amounts in SAR. The contract starts on the arrival date. "
+"Confirm the contract to create the employee."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+msgid "Awaiting Contract"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_incoming_worker_view_search
+msgid "Visa Expired Before Arrival"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__file_data
+msgid "Main Visa PDF"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__reviewed
+msgid "Extracted Details Reviewed"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__full_allocation
+msgid "All Missions Included"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__main_visa_id
+msgid "Created Main Visa"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__existing_visa_id
+msgid "Existing Main Visa"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__created_at
+msgid "Creation Time"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__created_by_id
+msgid "Created By"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid "Completed imports cannot be changed."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid "Only draft imports can be analyzed."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid ""
+"Review the extracted details and mark them reviewed before creating the Main"
+" Visa."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid ""
+"Enter a valid Main Visa number, establishment number and Hijri issue date."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid ""
+"This Main Visa already exists. Open the existing record; this import will "
+"not overwrite it."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid ""
+"Every allocation needs nationality, profession, issuing mission and a "
+"positive quantity."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid ""
+"Main Visa created from a reviewed authorization PDF. Check all missions "
+"before importing workers."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid "Allocation lines cannot be moved between imports."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid "Use the import actions to create the Main Visa."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid "Create a new import to use a different source PDF."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/main_visa_pdf_import.py:0
+msgid ""
+"The authorization PDF could not be read safely. Upload the original text PDF"
+" printed from MOFA, not a screenshot or scanned PDF."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.actions.act_window,name:manpower_recruitment.main_visa_pdf_import_action
+#: model:ir.ui.menu,name:manpower_recruitment.main_visa_pdf_import_menu
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.main_visa_pdf_import_list
+msgid "Main Visa PDF Imports"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.main_visa_pdf_import_form
+msgid "Main Visa PDF Import"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.main_visa_pdf_import_form
+msgid "Analyze PDF"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.main_visa_pdf_import_form
+msgid "Create Main Visa"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.main_visa_pdf_import_form
+msgid "Open Main Visa"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.main_visa_pdf_import_form
+msgid ""
+"Upload the original authorization PDF printed from MOFA. This import creates"
+" the Main Visa and allocation lines, not individual workers."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.main_visa_pdf_import_form
+msgid ""
+"The PDF may be filtered to one mission. Leave All Missions Included "
+"unchecked unless the lines cover the complete authorization. Otherwise the "
+"Main Visa will require allocation review."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_breakdown_enabled
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_version__manpower_breakdown_enabled
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.employee_recruitment_payroll_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.version_recruitment_payroll_form
+msgid "Recruitment Allowance Breakdown"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_duration_years
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_version__manpower_duration_years
+msgid "Recruitment Contract Duration (Years)"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__manpower_source_worker_id
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_version__manpower_source_worker_id
+msgid "Recruitment Source"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__payroll_version_id
+msgid "Transferred Odoo Contract"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__payroll_transferred_at
+msgid "Payroll Transfer Time"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_incoming_worker__payroll_transferred_by_id
+msgid "Payroll Transferred By"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid "Use the contract transfer action to record payroll integration."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid "Payroll Officer access is required to transfer contract details."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid "Select the employee company before transferring the contract."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid "Contract transfer requires a Saudi company with SAR currency."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid ""
+"Enter arrival date, positive contract duration and basic salary before "
+"payroll transfer."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid ""
+"This employee already has contract history. Review the existing contract "
+"instead of overwriting it."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid ""
+"This employee has existing contract values or payroll history. Nothing was "
+"overwritten; review the existing contract."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid ""
+"Approved recruitment terms transferred to the Odoo contract. Future salary "
+"changes are managed on the employee contract."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid ""
+"Contract dates, salary and allowances transferred from the approved "
+"recruitment record."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid "No payroll contract has been transferred yet."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid "Keep the allowance breakdown enabled; edit its individual components."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid "Allowance amounts cannot be negative."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid ""
+"Confirm the recruitment contract and employee before transferring to "
+"payroll."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid ""
+"Edit Food, Project, Incentive and Others; their payroll total is calculated "
+"automatically."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/payroll_integration.py:0
+msgid ""
+"Recruitment allowance rules are missing, disabled or out of order. Review "
+"the Saudi monthly payroll structure."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.employee_recruitment_payroll_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.version_recruitment_payroll_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.employee_recruitment_payroll_form
+msgid ""
+"The Other Allowances total includes Food, Project, Incentive and Others. "
+"Each component appears separately on the monthly payslip."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.worker_payroll_transfer_form
+msgid "Transfer Contract to Payroll"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.worker_payroll_transfer_form
+msgid "Open Odoo Contract"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.employee_recruitment_payroll_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.version_recruitment_payroll_form
+msgid "Recruitment Terms Transferred"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.employee_recruitment_payroll_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.version_recruitment_payroll_form
+msgid ""
+"Recruitment terms have not been transferred to this contract. These amounts "
+"are not included in payroll until transfer. Use Transfer Contract to Payroll"
+" on the approved recruitment record; existing contract values require HR "
+"review."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.actions.act_window,name:manpower_recruitment.onboarding_activities_action
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__onboarding_ids
+#: model:ir.ui.menu,name:manpower_recruitment.onboarding_activities_menu
+msgid "Onboarding Activities"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__onboarding_done
+msgid "Completed Activities"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__onboarding_ready_by
+msgid "Readiness Approved By"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__onboarding_ready_at
+msgid "Readiness Approval Time"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_hr_employee__onboarding_ready_reason
+msgid "Readiness Approval Note"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_activity__kind
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__kind
+msgid "Activity"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_activity__state__pending
+msgid "Pending"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_activity__responsible_id
+msgid "Responsible Person"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_activity__completion_date
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__completion_date
+msgid "Completion Date"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_activity__completed_by
+msgid "Completed By"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_activity__batch_id
+msgid "Completion Update"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_activity__notes
+msgid "Completion Notes"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__name
+msgid "Reference"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__company_id
+msgid "Company"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__employee_ids
+msgid "Selected Employees"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__operation
+msgid "Operation"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__operation__complete
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.onboarding_activity_form
+msgid "Complete Activity"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__operation__ready
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.employee_onboarding_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.onboarding_employee_list
+msgid "Approve Ready for Marketing"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__notes
+msgid "Notes / Override Reason"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__evidence
+msgid "Shared Supporting Document"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__evidence_name
+msgid "Document Name"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__applied_by
+msgid "Applied By"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_onboarding_batch__applied_at
+msgid "Applied At"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid ""
+"Updated: %(changed)s. Already completed/approved and skipped: %(skipped)s."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "HR Officer access is required for onboarding."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Onboarding Update"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Onboarding activities are retained for audit."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Onboarding updates are retained for audit."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Use the onboarding approval action to record readiness."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "An approved readiness status cannot be changed directly."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Select at least one employee."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Select employees from one company per update."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Start onboarding from the employee record."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Use an onboarding update to complete activities."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Select employees from the update company."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Select active recruitment employees only."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Choose an activity and a completion date that is not in the future."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid ""
+"Onboarding completed: %(activity)s; date: %(date)s; update #%(update)s. "
+"Notes: %(notes)s"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid ""
+"Ready for Marketing approved. Pending activities: %(pending)s. Reason: "
+"%(reason)s. Update #%(update)s."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Select recruitment employees only."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "Use Apply Update to record results."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid ""
+"Applied onboarding updates cannot be changed. Use chatter for additional "
+"notes and attachments."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "An override reason is required when any activity is pending."
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+msgid "None"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.onboarding_batch_form
+msgid "Apply Update"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.onboarding_batch_form
+msgid "Apply this update to all selected employees?"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.onboarding_batch_form
+msgid ""
+"HR approval can proceed with pending activities only when an override reason"
+" is entered. Pending activities stay open."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.onboarding_batch_form
+msgid ""
+"Review the selected employees before applying. Already completed activities "
+"are skipped. The shared supporting document remains on this update."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.employee_onboarding_form
+msgid "Onboarding"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.employee_onboarding_form
+msgid "Initialize Activities"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.employee_onboarding_form
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.onboarding_employee_list
+msgid "Update Onboarding Activities"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_activity__kind__medical
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__kind__medical
+msgid "Medical Checkup"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_activity__kind__insurance
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__kind__insurance
+msgid "Medical Insurance"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_activity__kind__iqama
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__kind__iqama
+msgid "Issuing Iqama"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_activity__kind__iqama_print
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__kind__iqama_print
+msgid "Printing Iqama"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_activity__kind__sim
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__kind__sim
+msgid "Mobile SIM Card"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_activity__kind__bank
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__kind__bank
+msgid "Bank Account"
+msgstr ""
+
+#. module: manpower_recruitment
+#. odoo-python
+#: code:addons/manpower_recruitment/models/onboarding.py:0
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_activity__kind__training
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__manpower_onboarding_batch__kind__training
+msgid "Training"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields.selection,name:manpower_recruitment.selection__hr_employee__manpower_recruitment_status__ready
+msgid "Ready for Marketing"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.actions.act_window,name:manpower_recruitment.onboarding_employees_action
+#: model:ir.ui.menu,name:manpower_recruitment.onboarding_employees_menu
+msgid "Employee Onboarding"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.actions.act_window,name:manpower_recruitment.onboarding_batches_action
+#: model:ir.ui.menu,name:manpower_recruitment.onboarding_batches_menu
+msgid "Onboarding Updates"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.manpower_mofa_import_view_form
+msgid "Review Missing Main Visa"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.main_visa_pdf_import_form
+msgid "Create Main Visa & Match Allocations"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.main_visa_pdf_import_form
+msgid "Return to MOFA Import"
+msgstr ""
+
+#. module: manpower_recruitment
+#: model:ir.model.fields,field_description:manpower_recruitment.field_manpower_main_visa_pdf_import__source_mofa_id
+msgid "Source MOFA Import"
+msgstr ""
+
+#. module: manpower_recruitment
+#: code:addons/manpower_recruitment/models/mofa_main_visa.py:15
+msgid "Parse and review the MOFA PDF first."
+msgstr ""
+
+#. module: manpower_recruitment
+#: code:addons/manpower_recruitment/models/mofa_main_visa.py:51
+msgid "The source MOFA import cannot be changed."
+msgstr ""
+
+#. module: manpower_recruitment
+#: code:addons/manpower_recruitment/models/mofa_main_visa.py:62
+msgid ""
+"The source PDF or visa number changed. Start a new Main Visa review from the"
+" MOFA import."
+msgstr ""
+
+#. module: manpower_recruitment
+#: code:addons/manpower_recruitment/models/mofa_main_visa.py:69
+msgid ""
+"Confirm All Missions Included only after completing the full authorized "
+"allocation."
+msgstr ""
+
+#. module: manpower_recruitment
+#: model_terms:ir.ui.view,arch_db:manpower_recruitment.main_visa_pdf_import_form
+msgid ""
+"Review the authorized quantities, not the number of issued workers. Complete"
+" any missing missions, then confirm All Missions Included and Extracted "
+"Details Reviewed. Worker import remains a separate step."
+msgstr ""

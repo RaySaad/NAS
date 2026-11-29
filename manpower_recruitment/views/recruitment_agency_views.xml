@@ -1,0 +1,77 @@
+<odoo>
+    <record id="manpower_recruitment_agency_view_list" model="ir.ui.view">
+        <field name="name">manpower.recruitment.agency.view.list</field>
+        <field name="model">manpower.recruitment.agency</field>
+        <field name="arch" type="xml">
+            <list string="Recruitment Agencies">
+                <field name="name"/>
+                <field name="agency_code"/>
+                <field name="country_id"/>
+                <field name="contact_person"/>
+                <field name="phone"/>
+                <field name="email"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="manpower_recruitment_agency_view_form" model="ir.ui.view">
+        <field name="name">manpower.recruitment.agency.view.form</field>
+        <field name="model">manpower.recruitment.agency</field>
+        <field name="arch" type="xml">
+            <form string="Recruitment Agency">
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="Agency Name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="agency_code"/>
+                            <field name="country_id"/>
+                            <field name="contact_person"/>
+                            <field name="active"/>
+                        </group>
+                        <group>
+                            <field name="phone"/>
+                            <field name="email"/>
+                            <field name="website"/>
+                        </group>
+                    </group>
+                    <group string="Address">
+                        <field name="street"/>
+                        <field name="street2"/>
+                        <field name="city"/>
+                        <field name="state_id"/>
+                        <field name="zip"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="manpower_recruitment_agency_view_search" model="ir.ui.view">
+        <field name="name">manpower.recruitment.agency.view.search</field>
+        <field name="model">manpower.recruitment.agency</field>
+        <field name="arch" type="xml">
+            <search string="Recruitment Agencies">
+                <field name="name"/>
+                <field name="agency_code"/>
+                <field name="country_id"/>
+                <filter string="Active" name="active" domain="[('active', '=', True)]"/>
+                <filter string="Archived" name="archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter string="Country" name="group_country" context="{'group_by': 'country_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="manpower_recruitment_agency_action" model="ir.actions.act_window">
+        <field name="name">Agencies</field>
+        <field name="res_model">manpower.recruitment.agency</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="manpower_recruitment_agency_view_search"/>
+    </record>
+</odoo>

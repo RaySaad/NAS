@@ -1,0 +1,843 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 19\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:92
+#: model:ir.model,name:manpower_onboarding_operations.model_manpower_activity_result
+#: model_terms:ir.ui.view,arch_db:manpower_onboarding_operations.activity_list
+#: model_terms:ir.ui.view,arch_db:manpower_onboarding_operations.activity_form
+msgid "Record Activity Result"
+msgstr "تسجيل نتيجة النشاط"
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:244
+#: code:addons/manpower_onboarding_operations/models/referral.py:137
+msgid "Recorded history cannot be changed."
+msgstr "لا يمكن تغيير السجل المحفوظ."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:247
+#: code:addons/manpower_onboarding_operations/models/referral.py:140
+msgid "Recorded history cannot be deleted."
+msgstr "لا يمكن حذف السجل المحفوظ."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:23
+msgid "HR access is required to select employees for onboarding."
+msgstr "يلزم توفر صلاحية الموارد البشرية لاختيار الموظفين للتهيئة."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:87
+#: code:addons/manpower_onboarding_operations/models/operations.py:269
+msgid "Select one activity type and one company per update."
+msgstr "حدد نوع نشاط واحدًا وشركة واحدة لكل تحديث."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:106
+msgid "Enter a completion date that is not in the future."
+msgstr "أدخل تاريخ إنجاز لا يقع في المستقبل."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:108
+msgid ""
+"This activity is already completed. Its recorded result cannot be "
+"overwritten."
+msgstr "هذا النشاط مكتمل بالفعل ولا يمكن استبدال نتيجته المسجلة."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:205
+msgid "Activity result recorded by %(user)s on %(date)s."
+msgstr "سجل %(user)s نتيجة النشاط بتاريخ %(date)s."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:239
+msgid "History is created only by an onboarding action."
+msgstr "يُنشأ السجل فقط من خلال إجراء تهيئة معتمد."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:265
+msgid "Select activities once each."
+msgstr "حدد كل نشاط مرة واحدة فقط."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:309
+msgid ""
+"Use Onboarding Activities and Record Activity Result. Enter the required "
+"details for each worker there."
+msgstr ""
+"افتح أنشطة تهيئة العمالة واختر تسجيل نتيجة النشاط، ثم أدخل البيانات المطلوبة"
+" لكل عامل."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:311
+msgid "HR access is required to approve readiness."
+msgstr "يلزم توفر صلاحية الموارد البشرية لاعتماد الجاهزية."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:315
+#: code:addons/manpower_onboarding_operations/models/operations.py:123
+#: code:addons/manpower_onboarding_operations/models/operations.py:142
+msgid ""
+"An HR Manager and a recorded reason are required after a failed medical "
+"result."
+msgstr ""
+"بعد عدم اجتياز الفحص الطبي، يلزم اعتماد مدير الموارد البشرية وتسجيل سبب "
+"الاستثناء."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:62
+msgid "Use Record Activity Result to update onboarding details."
+msgstr "استخدم تسجيل نتيجة النشاط لتحديث بيانات التهيئة."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:64
+msgid "Only an HR Manager can assign the responsible person."
+msgstr "يمكن لمدير الموارد البشرية فقط تعيين المسؤول عن النشاط."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:71
+msgid "You do not have permission to update this activity in this company."
+msgstr "ليست لديك صلاحية تحديث هذا النشاط في هذه الشركة."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:74
+msgid "Select active recruitment employees only."
+msgstr "حدد موظفي استقدام نشطين فقط."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:118
+msgid "Select Passed, Recheck Required or Failed for every worker."
+msgstr "حدد لكل عامل: اجتاز الفحص، يلزم إعادة الفحص، أو لم يجتز الفحص."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:120
+msgid ""
+"Completed medical results are retained. An HR Manager must review later "
+"medical changes separately."
+msgstr ""
+"تُحفظ النتائج الطبية المكتملة. يجب أن يراجع مدير الموارد البشرية أي تغييرات "
+"طبية لاحقة بشكل منفصل."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:135
+msgid ""
+"Enter a 10-digit Iqama number and an expiry date after the completion date."
+msgstr "أدخل رقم إقامة من 10 أرقام وتاريخ انتهاء بعد تاريخ الإنجاز."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:139
+msgid "Initialize the medical activity before issuing Iqama."
+msgstr "أنشئ نشاط الفحص الطبي قبل إصدار الإقامة."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:144
+msgid ""
+"The employee already has a different Iqama number. Ask HR to resolve it "
+"first."
+msgstr ""
+"لدى الموظف رقم إقامة مختلف بالفعل. اطلب من الموارد البشرية معالجة التعارض "
+"أولًا."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:149
+msgid "This Iqama number is already assigned to another employee."
+msgstr "رقم الإقامة هذا مسجل لموظف آخر بالفعل."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:178
+msgid "Enter a valid mobile number for every worker."
+msgstr "أدخل رقم جوال صحيحًا لكل عامل."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:171
+#: code:addons/manpower_onboarding_operations/models/operations.py:166
+msgid "Medical pass inferred from successful Iqama issuance."
+msgstr "تم استنتاج اجتياز الفحص الطبي من إصدار الإقامة بنجاح."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:186
+msgid "Select a bank for every worker."
+msgstr "حدد البنك لكل عامل."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:190
+msgid ""
+"Ask HR to create the employee work contact before linking a bank account."
+msgstr ""
+"اطلب من الموارد البشرية إنشاء جهة اتصال العمل للموظف قبل ربط الحساب البنكي."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/operations.py:194
+msgid ""
+"This IBAN is linked to a different owner, company or bank. Ask HR to resolve"
+" it."
+msgstr ""
+"هذا الآيبان مرتبط بمالك أو شركة أو بنك مختلف. اطلب من الموارد البشرية معالجة"
+" التعارض."
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_hr_employee__manpower_iqama_expiry
+msgid "Onboarding Iqama Expiry Date"
+msgstr "تاريخ انتهاء الإقامة المسجل عند التهيئة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__employee_id
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__worker_name
+msgid "Worker"
+msgstr "العامل"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__medical_result
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__medical_result
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__medical_result
+msgid "Medical Result"
+msgstr "نتيجة الفحص الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_activity__medical_result__passed
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_event__medical_result__passed
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_activity_result_line__medical_result__passed
+msgid "Passed"
+msgstr "اجتاز الفحص"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_activity__medical_result__recheck
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_event__medical_result__recheck
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_activity_result_line__medical_result__recheck
+msgid "Recheck Required"
+msgstr "يلزم إعادة الفحص"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_activity__medical_result__failed
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_event__medical_result__failed
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_activity_result_line__medical_result__failed
+msgid "Failed"
+msgstr "لم يجتز الفحص"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__medical_source
+msgid "Medical Source"
+msgstr "مصدر النتيجة الطبية"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_activity__medical_source__clinic
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_event__source__clinic
+msgid "Clinic Result"
+msgstr "نتيجة العيادة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_activity__medical_source__iqama
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_event__source__iqama
+msgid "Inferred from Iqama Issuance"
+msgstr "اجتياز مستنتج من إصدار الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_activity__medical_source__override
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_event__source__override
+msgid "HR Manager Override"
+msgstr "استثناء معتمد من مدير الموارد البشرية"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__medical_overridden
+msgid "Medical Overridden"
+msgstr "تم اعتماد استثناء طبي"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__event_ids
+msgid "Update History"
+msgstr "سجل التحديثات"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__can_update
+msgid "Can Update"
+msgstr "يمكن التحديث"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__insurance_number
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__insurance_number
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__insurance_number
+msgid "Insurance Number"
+msgstr "رقم التأمين"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__insurance_provider
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__insurance_provider
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__insurance_provider
+msgid "Insurance Provider"
+msgstr "شركة التأمين"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__iqama_number
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__iqama_number
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__iqama_number
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral_line__iqama_number
+msgid "Iqama Number"
+msgstr "رقم الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__iqama_expiry
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__iqama_expiry
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__iqama_expiry
+msgid "Iqama Expiry"
+msgstr "تاريخ انتهاء الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__mobile_number
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__mobile_number
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__mobile_number
+msgid "Mobile Number"
+msgstr "رقم الجوال"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__iban
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__iban
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__iban
+msgid "IBAN"
+msgstr "رقم الآيبان"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_activity__bank_id
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__bank_id
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__bank_id
+msgid "Bank"
+msgstr "البنك"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model,name:manpower_onboarding_operations.model_manpower_onboarding_event
+msgid "Onboarding Result History"
+msgstr "سجل نتائج أنشطة التهيئة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__activity_id
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__activity_id
+msgid "Activity"
+msgstr "النشاط"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__worker_name
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__worker_name
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral_line__worker_name
+msgid "Worker Name"
+msgstr "اسم العامل"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__kind
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result__kind
+msgid "Kind"
+msgstr "نوع النشاط"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__company_id
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_clinic_settings__company_id
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__company_id
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral_line__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__actor_id
+msgid "Actor"
+msgstr "منفذ الإجراء"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__recorded_at
+msgid "Recorded At"
+msgstr "وقت التسجيل"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__result_date
+msgid "Result Date"
+msgstr "تاريخ النتيجة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__source
+msgid "Source"
+msgstr "المصدر"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_onboarding_event__source__readiness
+msgid "Readiness Override"
+msgstr "استثناء اعتماد الجاهزية"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__notes
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__evidence
+msgid "Supporting Document"
+msgstr "المستند الداعم"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_onboarding_event__evidence_name
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result__evidence_name
+msgid "Document Name"
+msgstr "اسم المستند"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_activity_result__kind__medical
+msgid "Medical Checkup"
+msgstr "الفحص الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_activity_result__kind__insurance
+msgid "Medical Insurance"
+msgstr "التأمين الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_activity_result__kind__iqama
+msgid "Issuing Iqama"
+msgstr "إصدار الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_activity_result__kind__iqama_print
+msgid "Printing Iqama"
+msgstr "طباعة الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_activity_result__kind__sim
+msgid "Mobile SIM Card"
+msgstr "شريحة الجوال"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_activity_result__kind__bank
+msgid "Bank Account"
+msgstr "الحساب البنكي"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_activity_result__kind__training
+msgid "Training"
+msgstr "التدريب"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result__completion_date
+msgid "Completion Date"
+msgstr "تاريخ الإنجاز"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result__reason
+msgid "Notes / Override Reason"
+msgstr "الملاحظات / سبب الاستثناء"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result__evidence
+msgid "Shared Supporting Document"
+msgstr "المستند الداعم المشترك"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result__line_ids
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__line_ids
+msgid "Line"
+msgstr "البنود"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model,name:manpower_onboarding_operations.model_manpower_activity_result_line
+msgid "Worker Activity Result"
+msgstr "نتيجة نشاط العامل"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__wizard_id
+msgid "Wizard"
+msgstr "معالج التحديث"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_activity_result_line__reason
+msgid "Worker Notes / Override Reason"
+msgstr "ملاحظات العامل / سبب الاستثناء"
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/referral.py:79
+msgid "Clinic letters are retained for history."
+msgstr "تُحفظ خطابات العيادة لأغراض التوثيق."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/referral.py:21
+#: code:addons/manpower_onboarding_operations/models/referral.py:26
+msgid "Only an HR Manager can configure the clinic letter stamp."
+msgstr "يمكن لمدير الموارد البشرية فقط إعداد ختم خطاب العيادة."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/referral.py:50
+#: code:addons/manpower_onboarding_operations/models/referral.py:58
+msgid "Medical activity permission is required."
+msgstr "يلزم توفر صلاحية نشاط الفحص الطبي."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/referral.py:53
+msgid "Select an active allowed company."
+msgstr "حدد شركة مسموحًا بها ومفعلة حاليًا."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/referral.py:90
+msgid "Select medical activities from the referral company."
+msgstr "حدد أنشطة الفحص الطبي التابعة لشركة الإحالة."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/referral.py:94
+msgid ""
+"Ask an HR Manager to upload the approved company stamp in Clinic Letter "
+"Settings."
+msgstr ""
+"اطلب من مدير الموارد البشرية رفع ختم الشركة المعتمد في إعدادات خطاب العيادة."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/referral.py:113
+#: code:addons/manpower_onboarding_operations/models/referral.py:151
+msgid "Issue the clinic letter before printing."
+msgstr "أصدر خطاب العيادة قبل طباعته."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/referral.py:133
+msgid "Use Issue Letter to create the worker snapshots."
+msgstr "استخدم إصدار الخطاب لحفظ بيانات العمال وقت الإصدار."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/referral.py:62
+msgid "Use Issue Letter to prepare the referral."
+msgstr "استخدم إصدار الخطاب لتجهيز الإحالة."
+
+#. module: manpower_onboarding_operations
+#: code:addons/manpower_onboarding_operations/models/referral.py:75
+msgid ""
+"Issued clinic letters cannot be changed. Create a new referral for a "
+"recheck."
+msgstr "لا يمكن تغيير خطابات العيادة الصادرة. أنشئ إحالة جديدة لإعادة الفحص."
+
+#. module: manpower_onboarding_operations
+#: model:ir.model,name:manpower_onboarding_operations.model_manpower_clinic_settings
+#: model:ir.actions.act_window,name:manpower_onboarding_operations.settings_action
+#: model:ir.ui.menu,name:manpower_onboarding_operations.menu_settings
+msgid "Clinic Letter Settings"
+msgstr "إعدادات خطاب العيادة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_clinic_settings__stamp
+msgid "Approved Company Stamp"
+msgstr "ختم الشركة المعتمد"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model,name:manpower_onboarding_operations.model_manpower_medical_referral
+#: model:ir.actions.report,name:manpower_onboarding_operations.report_medical_referral
+msgid "Medical Referral Letter"
+msgstr "خطاب إحالة للفحص الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__clinic_name
+msgid "Clinic Name"
+msgstr "اسم العيادة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__examination_type
+msgid "Examination Type"
+msgstr "نوع الفحص"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_medical_referral__examination_type__iqama
+msgid "Iqama"
+msgstr "الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_medical_referral__examination_type__driving
+msgid "Driving Licence"
+msgstr "رخصة القيادة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_medical_referral__examination_type__baladiya
+msgid "Municipality / Baladiya"
+msgstr "فحص البلدية"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_medical_referral__examination_type__fitness
+msgid "Medical Fitness"
+msgstr "اللياقة الطبية"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__referral_date
+msgid "Referral Date"
+msgstr "تاريخ الإحالة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__activity_ids
+#: model_terms:ir.ui.view,arch_db:manpower_onboarding_operations.referral_form
+msgid "Workers for Examination"
+msgstr "العمال المطلوب فحصهم"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_medical_referral__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields.selection,name:manpower_onboarding_operations.selection__manpower_medical_referral__state__issued
+msgid "Issued"
+msgstr "تم الإصدار"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__issued_by
+msgid "Issued By"
+msgstr "أصدره"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__issued_at
+msgid "Issued At"
+msgstr "وقت الإصدار"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__stamp
+msgid "Stamp"
+msgstr "الختم"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral__company_name
+msgid "Company Name"
+msgstr "اسم الشركة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model,name:manpower_onboarding_operations.model_manpower_medical_referral_line
+msgid "Clinic Letter Worker Snapshot"
+msgstr "بيانات العامل عند إصدار خطاب العيادة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral_line__referral_id
+msgid "Referral"
+msgstr "الإحالة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral_line__worker_reference
+msgid "Worker Reference"
+msgstr "الرقم المرجعي للعامل"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral_line__border_number
+msgid "Border Number"
+msgstr "رقم الحدود"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model.fields,field_description:manpower_onboarding_operations.field_manpower_medical_referral_line__gender
+msgid "Gender"
+msgstr "الجنس"
+
+#. module: manpower_onboarding_operations
+#: model:ir.model,name:manpower_onboarding_operations.model_report_manpower_onboarding_operations_medical_letter
+msgid "Medical Referral Report"
+msgstr "تقرير الإحالة للفحص الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:report.paperformat,name:manpower_onboarding_operations.paper_medical
+msgid "Manpower Medical A4"
+msgstr "خطاب الفحص الطبي A4"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups,name:manpower_onboarding_operations.group_operator
+msgid "Onboarding Operator"
+msgstr "مسؤول أنشطة التهيئة"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups.privilege,name:manpower_onboarding_operations.privilege_medical
+msgid "Onboarding: Medical Checkup"
+msgstr "التهيئة: الفحص الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups,name:manpower_onboarding_operations.group_medical
+msgid "Update Medical Checkup"
+msgstr "تحديث الفحص الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups.privilege,name:manpower_onboarding_operations.privilege_insurance
+msgid "Onboarding: Medical Insurance"
+msgstr "التهيئة: التأمين الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups,name:manpower_onboarding_operations.group_insurance
+msgid "Update Medical Insurance"
+msgstr "تحديث التأمين الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups.privilege,name:manpower_onboarding_operations.privilege_iqama
+msgid "Onboarding: Issuing Iqama"
+msgstr "التهيئة: إصدار الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups,name:manpower_onboarding_operations.group_iqama
+msgid "Update Issuing Iqama"
+msgstr "تحديث إصدار الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups.privilege,name:manpower_onboarding_operations.privilege_iqama_print
+msgid "Onboarding: Printing Iqama"
+msgstr "التهيئة: طباعة الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups,name:manpower_onboarding_operations.group_iqama_print
+msgid "Update Printing Iqama"
+msgstr "تحديث طباعة الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups.privilege,name:manpower_onboarding_operations.privilege_sim
+msgid "Onboarding: Mobile SIM Card"
+msgstr "التهيئة: شريحة الجوال"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups,name:manpower_onboarding_operations.group_sim
+msgid "Update Mobile SIM Card"
+msgstr "تحديث شريحة الجوال"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups.privilege,name:manpower_onboarding_operations.privilege_bank
+msgid "Onboarding: Bank Account"
+msgstr "التهيئة: الحساب البنكي"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups,name:manpower_onboarding_operations.group_bank
+msgid "Update Bank Account"
+msgstr "تحديث الحساب البنكي"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups.privilege,name:manpower_onboarding_operations.privilege_training
+msgid "Onboarding: Training"
+msgstr "التهيئة: التدريب"
+
+#. module: manpower_onboarding_operations
+#: model:res.groups,name:manpower_onboarding_operations.group_training
+msgid "Update Training"
+msgstr "تحديث التدريب"
+
+#. module: manpower_onboarding_operations
+#: model:ir.rule,name:manpower_onboarding_operations.company_model_manpower_onboarding_event
+#: model:ir.rule,name:manpower_onboarding_operations.company_model_manpower_medical_referral
+#: model:ir.rule,name:manpower_onboarding_operations.company_model_manpower_medical_referral_line
+#: model:ir.rule,name:manpower_onboarding_operations.company_model_manpower_clinic_settings
+msgid "Allowed Companies"
+msgstr "الشركات المسموح بها"
+
+#. module: manpower_onboarding_operations
+#: model:ir.rule,name:manpower_onboarding_operations.rule_activity_medical
+#: model:ir.rule,name:manpower_onboarding_operations.rule_event_medical
+msgid "Medical Checkup activities"
+msgstr "أنشطة الفحص الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:ir.rule,name:manpower_onboarding_operations.rule_activity_insurance
+#: model:ir.rule,name:manpower_onboarding_operations.rule_event_insurance
+msgid "Medical Insurance activities"
+msgstr "أنشطة التأمين الطبي"
+
+#. module: manpower_onboarding_operations
+#: model:ir.rule,name:manpower_onboarding_operations.rule_activity_iqama
+#: model:ir.rule,name:manpower_onboarding_operations.rule_event_iqama
+msgid "Issuing Iqama activities"
+msgstr "أنشطة إصدار الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.rule,name:manpower_onboarding_operations.rule_activity_iqama_print
+#: model:ir.rule,name:manpower_onboarding_operations.rule_event_iqama_print
+msgid "Printing Iqama activities"
+msgstr "أنشطة طباعة الإقامة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.rule,name:manpower_onboarding_operations.rule_activity_sim
+#: model:ir.rule,name:manpower_onboarding_operations.rule_event_sim
+msgid "Mobile SIM Card activities"
+msgstr "أنشطة شريحة الجوال"
+
+#. module: manpower_onboarding_operations
+#: model:ir.rule,name:manpower_onboarding_operations.rule_activity_bank
+#: model:ir.rule,name:manpower_onboarding_operations.rule_event_bank
+msgid "Bank Account activities"
+msgstr "أنشطة الحساب البنكي"
+
+#. module: manpower_onboarding_operations
+#: model:ir.rule,name:manpower_onboarding_operations.rule_activity_training
+#: model:ir.rule,name:manpower_onboarding_operations.rule_event_training
+msgid "Training activities"
+msgstr "أنشطة التدريب"
+
+#. module: manpower_onboarding_operations
+#: model:ir.rule,name:manpower_onboarding_operations.rule_activity_hr
+#: model:ir.rule,name:manpower_onboarding_operations.rule_event_hr
+msgid "HR activity visibility"
+msgstr "عرض أنشطة الموارد البشرية"
+
+#. module: manpower_onboarding_operations
+#: model:ir.rule,name:manpower_onboarding_operations.rule_activity_operator_default
+#: model:ir.rule,name:manpower_onboarding_operations.rule_event_operator_default
+msgid "Activity permission required"
+msgstr "يلزم توفر صلاحية النشاط"
+
+#. module: manpower_onboarding_operations
+#: model_terms:ir.ui.view,arch_db:manpower_onboarding_operations.result_form
+msgid ""
+"Enter a separate result for each worker. Existing employee bank accounts and"
+" salary allocations are preserved."
+msgstr ""
+"أدخل نتيجة مستقلة لكل عامل. ستبقى الحسابات البنكية وتوزيعات الرواتب الحالية "
+"محفوظة."
+
+#. module: manpower_onboarding_operations
+#: model_terms:ir.ui.view,arch_db:manpower_onboarding_operations.result_form
+msgid "Apply Results"
+msgstr "تطبيق النتائج"
+
+#. module: manpower_onboarding_operations
+#: model_terms:ir.ui.view,arch_db:manpower_onboarding_operations.result_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: manpower_onboarding_operations
+#: model:ir.actions.act_window,name:manpower_onboarding_operations.activities_action
+#: model:ir.ui.menu,name:manpower_onboarding_operations.menu_activities
+msgid "Onboarding Activities"
+msgstr "أنشطة تهيئة العمالة"
+
+#. module: manpower_onboarding_operations
+#: model:ir.ui.menu,name:manpower_onboarding_operations.menu_onboarding
+msgid "Manpower Onboarding"
+msgstr "تهيئة العمالة"
+
+#. module: manpower_onboarding_operations
+#: model_terms:ir.ui.view,arch_db:manpower_onboarding_operations.referral_form
+msgid "Issue Letter"
+msgstr "إصدار الخطاب"
+
+#. module: manpower_onboarding_operations
+#: model_terms:ir.ui.view,arch_db:manpower_onboarding_operations.referral_form
+msgid "Print Letter"
+msgstr "طباعة الخطاب"
+
+#. module: manpower_onboarding_operations
+#: model_terms:ir.ui.view,arch_db:manpower_onboarding_operations.referral_form
+msgid "Workers"
+msgstr "العمال"
+
+#. module: manpower_onboarding_operations
+#: model_terms:ir.ui.view,arch_db:manpower_onboarding_operations.referral_form
+msgid "Select workers with pending medical checkups..."
+msgstr "اختر العمال الذين لديهم فحص طبي قيد الانتظار..."
+
+#. module: manpower_onboarding_operations
+#: model:ir.actions.act_window,name:manpower_onboarding_operations.referrals_action
+#: model:ir.ui.menu,name:manpower_onboarding_operations.menu_referrals
+msgid "Medical Referral Letters"
+msgstr "خطابات الإحالة للفحص الطبي"

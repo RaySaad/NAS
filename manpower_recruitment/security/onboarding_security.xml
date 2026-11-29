@@ -1,0 +1,4 @@
+<odoo>
+ <record id="onboarding_activity_company_rule" model="ir.rule"><field name="name">Onboarding activity company</field><field name="model_id" ref="model_manpower_onboarding_activity"/><field name="domain_force">[('company_id', 'in', company_ids)]</field></record>
+ <record id="onboarding_batch_company_rule" model="ir.rule"><field name="name">Onboarding update company</field><field name="model_id" ref="model_manpower_onboarding_batch"/><field name="domain_force">[('company_id', 'in', company_ids)]</field></record>
+</odoo>

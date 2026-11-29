@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_employee_form_manpower_workforce" model="ir.ui.view">
+        <field name="name">hr.employee.form.manpower.workforce</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet/notebook" position="inside">
+                <page name="manpower_workforce" string="Manpower Workforce"
+                      groups="hr.group_hr_user" invisible="employee_type != 'worker'">
+                    <field name="company_id" invisible="1"/>
+                    <field name="employee_type" invisible="1"/>
+                    <group>
+                        <group name="manpower_housing_willingness" string="Housing and Willingness">
+                            <field name="manpower_housing_id"
+                                   domain="[('company_id', '=', company_id)]"
+                                   options="{'no_create': True}"
+                                   help="Select an existing housing location in the worker's company. Create locations from Manpower Operations / Housing Locations."/>
+                            <field name="manpower_willingness"/>
+                        </group>
+                        <group name="manpower_readiness" string="Readiness">
+                            <field name="manpower_hr_cleared"
+                                   help="For workers without a Recruitment status. When a Recruitment status exists, its onboarding approval controls readiness; this checkbox cannot override it."/>
+                            <field name="manpower_marketing_status" readonly="1"
+                                   help="Readiness for marketing is not a booking availability check. Leave, assignments and compliance checks are not included in this release."/>
+                            <field name="manpower_marketing_blockers" readonly="1"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

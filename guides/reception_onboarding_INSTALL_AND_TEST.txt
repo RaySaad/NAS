@@ -1,0 +1,182 @@
+UPDATING FROM BUILD 1.0.0
+Replace only manpower_onboarding_operations with the included folder, restart Odoo,
+and upgrade Manpower Onboarding Operations in Apps. Do not uninstall the module.
+Reopen the issued letter and click Print Letter. Verify Arabic names and headings.
+On a new draft, Workers now has a visible label and selection placeholder.
+
+MANPOWER HOUSING RECEPTION AND ONBOARDING OPERATIONS
+Build 1.0.1 — 21 November 2026 — Odoo 19 Enterprise
+
+PACKAGE CONTENTS
+manpower_workforce                 19.0.1.3.0  Update existing addon
+manpower_housing_reception         19.0.1.0.0  New addon
+manpower_onboarding_operations     19.0.1.0.1  Updated addon
+manpower_recruitment               19.0.4.1.1  Unchanged compatible baseline
+manpower_workforce_oca_naas                    Unchanged optional adapter
+
+INSTALLATION
+1. Back up your local test database and existing custom addon folders.
+2. Extract this ZIP outside the Odoo addon directory first. Copy the updated
+   manpower_workforce folder and the two new addon folders into your custom
+   addons directory. Avoid nested folders with the same module name.
+3. Recruitment 19.0.4.1.1 is included unchanged. If that version is already
+   installed, its folder does not need replacing. Do not replace a newer
+   Recruitment build with this baseline.
+4. Restart Odoo so it loads the updated Python files.
+5. In Apps, update the apps list, then upgrade Manpower Workforce Foundation.
+6. Install Manpower Onboarding Operations and Manpower Housing Reception.
+   Clear the Apps filter if the new addons are not visible.
+7. Do not uninstall the existing Recruitment or Workforce addons.
+8. The OCA/Naas adapter is optional and unchanged. Do not install it unless its
+   existing OCA dependencies are already available and you intend to use it.
+
+PERMISSIONS
+In Settings > Users > Access Rights, grant each operator the appropriate
+"Onboarding: ..." permission. The seven independent permissions are Medical
+Checkup, Medical Insurance, Issuing Iqama, Printing Iqama, Mobile SIM Card,
+Bank Account and Training. Users can hold several permissions.
+
+An operator can update any activity of their permitted type within their
+allowed companies, regardless of its Responsible Person. They do not need
+Employees/Officer access. Use the Manpower Onboarding application.
+The generic Onboarding Operator group alone grants no activity visibility.
+
+Employees > Administrator (HR Manager) can manage all activity types, assign
+the Responsible Person, configure stamps and approve medical exceptions.
+Ordinary HR Officers retain activity visibility, but need the relevant activity
+permission to record results. Existing readiness approval remains an HR action.
+Failed-medical exceptions require HR Manager access AND a nonblank reason.
+
+Housing Supervisor permissions and assigned housing are configured as before.
+Grant only the roles needed: combining a supervisor role with broad HR or
+Recruitment roles intentionally adds those roles' existing access.
+
+HOUSING RECEPTION
+Recruitment records arrival and confirms the contract to create/link the
+Worker employee, following the existing Recruitment workflow. Reception does
+not bypass that employee-creation step or approve a contract.
+
+Recruitment can set Expected Housing on the Incoming Worker. This is a planned
+destination, not an occupancy assignment. Existing arrived workers with linked
+employees are registered for reception when the new addon is installed.
+
+Supervisor flow:
+  Manpower Operations > Expected Arrivals > Receive Worker
+  OR Manpower Operations > Receive Worker for an unassigned arrival.
+Select your housing, enter the exact border number or EMP-<employee ID>
+reference, click Find Worker, verify the name, then Confirm Receipt when the
+worker is physically at the housing. Expected Arrivals lists only destinations
+assigned to the supervisor; unassigned workers require exact lookup.
+
+Receipt immediately assigns the employee to the housing, records the actor and
+time, and creates internal HR follow-up activities for visibility (not approval).
+It does not change readiness, willingness, payroll or marketing approval.
+Housing Receipts retains receipt history. Existing draft and confirmed audits
+are not rewritten; received workers appear in the next generated headcount.
+Workers already housed elsewhere require a separate transfer process. Transfers,
+checkout and the occupancy/audit dashboards are not part of this build.
+
+ONBOARDING RESULTS
+Open Manpower Onboarding > Onboarding Activities. Select one activity type,
+from one company, and click Record Activity Result. The same action is available
+on an individual activity. Enter different details for each worker; the date,
+notes and supporting document can be shared. Each history entry retains its
+supporting document after the update dialog is closed.
+
+Medical: choose Passed, Recheck Required or Failed. Recheck and Failed remain
+pending. Later results create new history entries. A failed result cannot be
+cleared via Recheck or Passed without a manager's recorded reason.
+Medical insurance: optional insurance number/provider; normal completion.
+Issuing Iqama: 10-digit number and expiry after the completion date required.
+Printing Iqama: normal completion, notes and supporting document.
+SIM: mobile number required; updates the native employee Work Mobile field.
+Bank: valid IBAN and existing bank required. Links the account to the employee's
+native Odoo 19 Bank Accounts field and work contact. Existing bank accounts,
+salary allocations and trust/payment authorization are not overwritten.
+Training: normal completion, notes and supporting document.
+
+IQAMA AND MEDICAL LINK
+Completing Iqama updates the employee Identification No. and Onboarding Iqama
+Expiry Date. If Saddad is installed, it also updates its current
+saddad_iqama_expiry and legacy identification_expiry_date fields when present.
+It does not substitute the unrelated visa-expiration field.
+
+Iqama completion automatically marks an incomplete medical activity Passed,
+with source "Inferred from Iqama Issuance". This is a workflow inference, not a
+claim that the system received a clinic laboratory result.
+
+If the medical result is explicitly Failed, the Iqama transition requires an
+HR Manager and reason. The medical activity is completed under an override,
+but its Failed result remains visible, together with the override history.
+Readiness approval after a Failed result likewise requires a manager and reason.
+No automatic readiness approval is performed by these activities.
+
+Previously completed activities are retained. An older completed medical task
+without a result can acquire the inferred-pass evidence during Iqama issuance;
+its original completion date, user and notes are preserved.
+The old generic Complete Activity batch cannot bypass the new required fields;
+use Record Activity Result instead. Historical batch records remain available.
+
+CLINIC LETTERS
+As HR Manager, open Manpower Onboarding > Clinic Letter Settings and upload
+your approved company stamp. One configuration is allowed per company. This
+build does not automatically reuse a stamp belonging to Naas from a sample.
+
+Medical operators open Medical Referral Letters, select the company, clinic,
+date, checkup type and the workers' medical activities, then Issue Letter.
+Types: Iqama, Driving Licence, Municipality/Baladiya, Medical Fitness.
+The Arabic/English layout follows the supplied medical-letter content: worker
+names, reference, gender, border number, Iqama number, preparer and stamp.
+The list supports multiple pages with repeated table headings.
+Issued letters preserve their worker data and stamp. For a recheck, issue a
+new letter instead of changing a previously issued letter.
+Printing uses the Odoo server's normal wkhtmltopdf configuration.
+
+FOCUSED ACCEPTANCE CHECKLIST
+Use dummy workers and separate operator accounts in your local test database.
+
+Housing
+[ ] Arrived worker + confirmed contract creates a Worker employee and reception.
+[ ] Expected housing is visible only to its supervisor; other locations hidden.
+[ ] Exact border-number lookup finds an eligible unassigned arrival.
+[ ] Receipt updates housing immediately, records supervisor/time and notifies HR.
+[ ] Receipt is rejected for a different company, unauthorized housing, duplicate
+    receipt, inactive/non-arrived worker or worker already housed elsewhere.
+[ ] Removing supervisor housing access blocks Find/Confirm immediately.
+[ ] A confirmed headcount remains unchanged; the next generated audit includes
+    the received worker. Generate Headcount disappears after generating lines.
+
+Permissions
+[ ] A SIM-only user can complete SIM work assigned to another user or unassigned.
+[ ] The same user cannot update Medical, Bank or Iqama, or see private HR fields.
+[ ] Give two permissions to one user and verify both work independently.
+[ ] HR Manager can assign responsibilities and update all seven activity types.
+
+Onboarding and medical
+[ ] Missing mobile/IBAN/bank/Iqama details block completion without partial updates.
+[ ] SIM, Iqama and bank completion update the correct employee fields.
+[ ] If Saddad is installed locally, check both relevant Iqama expiry displays.
+[ ] Existing bank accounts/payroll allocations remain intact.
+[ ] Iqama-only user completes Iqama: Medical becomes Passed with inferred source.
+[ ] Failed medical blocks an Iqama officer, even if they enter a reason.
+[ ] HR Manager with a blank reason is also blocked.
+[ ] Manager with a reason can proceed; Failed result and override remain visible.
+[ ] Recheck then Passed retains both result entries and supporting documents.
+[ ] Insurance optional fields, Iqama Printing and Training complete correctly.
+[ ] Completion does not automatically approve marketing readiness.
+
+Letters and Arabic
+[ ] Upload your stamp and print a clinic letter for several workers.
+[ ] Verify clinic, checkup type, date, identifiers, Arabic layout and stamp.
+[ ] Issue a new letter for a recheck; earlier letter remains unchanged.
+[ ] Switch an operator to Arabic and check menus, labels and validation messages.
+
+VALIDATION BOUNDARY
+Automated installation, upgrades, Arabic loading and regression checks run in a
+separate disposable Odoo 19 database using the installed Odoo runtime. Your
+existing local database and service were not changed.
+The clinic letter was generated from the actual QWeb template and visually
+checked as a two-page, 35-worker PDF using wkhtmltopdf. For the offline preview,
+external Odoo asset links were removed to avoid test-transaction asset locking.
+The live browser print/download flow, your actual stamp and existing third-party
+addon combinations still require the acceptance checks above.

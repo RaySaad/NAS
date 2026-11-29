@@ -1,0 +1,66 @@
+[
+  {
+    "module": "manpower_recruitment",
+    "name": "Manpower Recruitment",
+    "version": "19.0.4.1.1",
+    "dependencies": [
+      "base",
+      "web",
+      "contacts",
+      "hr",
+      "mail",
+      "l10n_sa_hr_payroll"
+    ],
+    "source_archive": "Manpower_Reception_Onboarding_odoo19_v1.0.1.zip"
+  },
+  {
+    "module": "manpower_workforce",
+    "name": "Manpower Workforce Foundation",
+    "version": "19.0.1.3.0",
+    "dependencies": [
+      "hr",
+      "mail"
+    ],
+    "source_archive": "Manpower_Reception_Onboarding_odoo19_v1.0.1.zip"
+  },
+  {
+    "module": "manpower_workforce_oca_naas",
+    "name": "Manpower Workforce OU Bridge - Naas Employee Extension",
+    "version": "19.0.1.0.0",
+    "dependencies": [
+      "manpower_workforce",
+      "employees_ext",
+      "operating_unit"
+    ],
+    "source_archive": "Manpower_Reception_Onboarding_odoo19_v1.0.1.zip"
+  },
+  {
+    "module": "manpower_housing_reception",
+    "name": "Manpower Housing Reception",
+    "version": "19.0.1.0.0",
+    "dependencies": [
+      "manpower_workforce",
+      "manpower_recruitment"
+    ],
+    "source_archive": "Manpower_Reception_Onboarding_odoo19_v1.0.1.zip"
+  },
+  {
+    "module": "manpower_onboarding_operations",
+    "name": "Manpower Onboarding Operations",
+    "version": "19.0.1.0.1",
+    "dependencies": [
+      "manpower_recruitment",
+      "base_iban"
+    ],
+    "source_archive": "Manpower_Reception_Onboarding_odoo19_v1.0.1.zip"
+  },
+  {
+    "module": "manpower_pricing",
+    "name": "Manpower Pricing Lab",
+    "version": "19.0.0.2.0",
+    "dependencies": [
+      "account"
+    ],
+    "source_archive": "Manpower_Pricing_odoo19_v0.2.0.zip"
+  }
+]

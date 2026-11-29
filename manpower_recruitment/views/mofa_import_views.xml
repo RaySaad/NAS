@@ -1,0 +1,124 @@
+<odoo>
+    <record id="manpower_mofa_import_view_list" model="ir.ui.view">
+        <field name="name">manpower.mofa.import.view.list</field>
+        <field name="model">manpower.mofa.import</field>
+        <field name="arch" type="xml">
+            <list string="MOFA PDF Imports" decoration-success="state == 'done'">
+                <field name="name"/>
+                <field name="pdf_filename"/>
+                <field name="detected_main_visa_number"/>
+                <field name="main_visa_id"/>
+                <field name="detected_worker_count"/>
+                <field name="created_count" optional="show"/>
+                <field name="updated_count" optional="show"/>
+                <field name="error_count" optional="show"/>
+                <field name="imported_by_id" optional="show"/>
+                <field name="imported_at" optional="show" widget="manpower_date"/>
+                <field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="manpower_mofa_import_view_form" model="ir.ui.view">
+        <field name="name">manpower.mofa.import.view.form</field>
+        <field name="model">manpower.mofa.import</field>
+        <field name="arch" type="xml">
+            <form string="MOFA PDF Import">
+                <header class="o_manpower_recruitment_statusbar_header">
+                    <button name="action_parse_pdf" type="object" string="Parse PDF" class="btn-primary" invisible="state == 'done'"/>
+                    <button name="action_review_main_visa" type="object" string="Review Missing Main Visa" class="btn-primary" invisible="state != 'parsed' or main_visa_id"/>
+                    <button name="action_import_workers" type="object" string="Import Workers" class="btn-primary" invisible="state != 'parsed'"/>
+                    <button name="action_match_allocations" type="object" string="Match Allocations" invisible="state != 'parsed'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,parsed,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button class="oe_stat_button" type="object" name="action_view_imported_workers" icon="fa-users" invisible="state != 'done'">
+                            <field name="detected_worker_count" widget="statinfo" string="Workers"/>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Source PDF">
+                            <field name="pdf_file" filename="pdf_filename" readonly="state == 'done'"/>
+                            <field name="pdf_filename" invisible="1"/>
+                            <field name="detected_main_visa_number"/>
+                            <field name="main_visa_id" readonly="state == 'done'" options="{'no_create': True}"/>
+                        </group>
+                        <group string="Import Summary">
+                            <field name="detected_worker_count" readonly="1"/>
+                            <field name="created_count" readonly="1" invisible="state != 'done'"/>
+                            <field name="updated_count" readonly="1" invisible="state != 'done'"/>
+                            <field name="skipped_count" readonly="1" invisible="state != 'done'"/>
+                            <field name="error_count" readonly="1" invisible="state != 'done'"/>
+                            <field name="imported_by_id" readonly="1" invisible="state != 'done'"/>
+                            <field name="imported_at" readonly="1" invisible="state != 'done'" widget="manpower_date"/>
+                        </group>
+                    </group>
+                    <group col="2" invisible="not warning_message_display" class="o_mofa_warning_section">
+                        <separator string="Warnings" colspan="2"/>
+                        <field name="warning_message_display" nolabel="1" readonly="1" colspan="2" class="o_mofa_warning_text"/>
+                    </group>
+                    <notebook>
+                        <page string="Issued Visas">
+                            <field name="line_ids" widget="manpower_top_scroll" readonly="state == 'done'">
+                                <list create="0" delete="0" editable="bottom" decoration-success="result_state == 'created'" decoration-info="result_state == 'updated'" decoration-muted="result_state == 'skipped'" decoration-danger="result_state == 'error'">
+                                    <field name="worker_name"/>
+                                    <field name="passport_number"/>
+                                    <field name="individual_visa_number"/>
+                                    <field name="visa_date" widget="manpower_date"/>
+                                    <field name="nationality_text"/>
+                                    <field name="nationality_id"/>
+                                    <field name="source_job_title"/>
+                                    <field name="source_origin"/>
+                                    <field name="allocation_id" domain="[('main_visa_id', '=', parent.main_visa_id)]" options="{'no_create': True}"/>
+                                    <field name="allocation_reviewed"/>
+                                    <field name="agency_name"/>
+                                    <field name="agency_match_type" widget="badge"/>
+                                    <field name="agency_match_score" optional="hide"/>
+                                    <field name="agency_id"/>
+                                    <field name="create_new_agency"/>
+                                    <field name="existing_worker_id" optional="show"/>
+                                    <field name="worker_id" optional="show"/>
+                                    <field name="result_state" widget="badge" optional="show"/>
+                                    <field name="result_message_display" optional="hide"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="manpower_mofa_import_view_search" model="ir.ui.view">
+        <field name="name">manpower.mofa.import.view.search</field>
+        <field name="model">manpower.mofa.import</field>
+        <field name="arch" type="xml">
+            <search string="MOFA PDF Imports">
+                <field name="name"/>
+                <field name="detected_main_visa_number"/>
+                <field name="main_visa_id"/>
+                <field name="pdf_filename"/>
+                <filter string="Ready to Import" name="parsed" domain="[('state', '=', 'parsed')]"/>
+                <filter string="Imported" name="done" domain="[('state', '=', 'done')]"/>
+                <group>
+                    <filter string="Status" name="group_state" context="{'group_by': 'state'}"/>
+                    <filter string="Main Visa" name="group_main_visa" context="{'group_by': 'main_visa_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="manpower_mofa_import_action" model="ir.actions.act_window">
+        <field name="name">MOFA PDF Imports</field>
+        <field name="res_model">manpower.mofa.import</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="manpower_mofa_import_view_search"/>
+        <field name="context">{'default_state': 'draft'}</field>
+    </record>
+</odoo>

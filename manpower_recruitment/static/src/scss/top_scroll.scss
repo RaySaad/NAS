@@ -1,0 +1,15 @@
+.o_manpower_top_scroll_table {
+    min-width: 0;
+    width: 100%;
+    .o_manpower_top_scroll {
+        overflow-x: auto;
+        overflow-y: hidden;
+        height: 20px;
+        max-width: 100%;
+        position: sticky;
+        top: 0;
+        z-index: 3;
+        background: var(--o-view-background-color, #fff);
+        > div { height: 1px; }
+    }
+}

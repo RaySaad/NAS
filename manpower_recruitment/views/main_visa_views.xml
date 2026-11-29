@@ -1,0 +1,125 @@
+<odoo>
+    <record id="manpower_main_visa_view_list" model="ir.ui.view">
+        <field name="name">manpower.main.visa.view.list</field>
+        <field name="model">manpower.main.visa</field>
+        <field name="arch" type="xml">
+            <list string="Main Visas">
+                <field name="visa_number"/>
+                <field name="establishment_number" optional="show"/>
+                <field name="allocated_worker_count"/>
+                <field name="assigned_worker_count"/>
+                <field name="remaining_worker_count"/>
+                <field name="issue_date" optional="show" widget="manpower_date"/>
+                <field name="expiry_date" widget="manpower_date"/>
+                <field name="issued_visa_count"/>
+                <field name="visa_state" widget="badge"/>
+                <field name="issue_date_hijri" optional="show" widget="manpower_hijri"/>
+                <field name="allocations_reviewed"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="manpower_main_visa_view_form" model="ir.ui.view">
+        <field name="name">manpower.main.visa.view.form</field>
+        <field name="model">manpower.main.visa</field>
+        <field name="arch" type="xml">
+            <form string="Main Visa">
+                <header>
+                    <button name="action_cancel_visa" type="object" string="Cancel Main Visa" invisible="visa_state == 'cancelled'" confirm="Cancel this Main Visa? Existing worker records will be retained."/>
+                    <button name="action_restore_visa" type="object" string="Restore Main Visa" invisible="visa_state != 'cancelled'"/>
+                    <field name="visa_state" widget="statusbar" statusbar_visible="active,expired,cancelled,completed"/>
+                    <button name="action_confirm_allocations" type="object" string="Confirm Allocations" class="btn-primary" invisible="allocations_reviewed"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button class="oe_stat_button" type="object" name="action_view_incoming_workers" icon="fa-users">
+                            <field name="assigned_worker_count" widget="statinfo" string="Assigned Workers"/>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <label for="visa_number"/>
+                        <h1><field name="visa_number" placeholder="Main Visa Number"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="establishment_number" placeholder="7001786602"/>
+                            <field name="allocated_worker_count"/>
+                            <field name="allocations_reviewed" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="issue_date_hijri" widget="manpower_hijri"/>
+                            <field name="issue_date" string="Visa Issue Date (Gregorian)" widget="manpower_date"/>
+                            <field name="expiry_date" widget="manpower_date"/>
+                            <field name="expiry_date_hijri" widget="manpower_hijri"/>
+                        </group>
+                    </group>
+                    <group string="Progress">
+                        <field name="issued_visa_count"/>
+                        <field name="assigned_worker_count" readonly="1"/>
+                        <field name="remaining_worker_count" readonly="1"/>
+                        <field name="completion_percent" widget="progressbar" readonly="1"/>
+                    </group>
+                    <notebook>
+                        <page string="Visa Allocations">
+                            <p>Enter the complete allocation by nationality, profession and issuing mission. A PDF filtered to one mission may not show the full allocation.</p>
+                            <field name="allocation_ids">
+                                <list editable="bottom">
+                                    <field name="nationality_id"/>
+                                    <field name="job_title"/>
+                                    <field name="origin"/>
+                                    <field name="gender"/>
+                                    <field name="religion" optional="hide"/>
+                                    <field name="worker_count" sum="Total"/>
+                                    <field name="assigned_count"/>
+                                    <field name="remaining_count"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Incoming Workers">
+                            <field name="incoming_worker_ids" readonly="1">
+                                <list create="0" edit="0" delete="0">
+                                    <field name="name"/>
+                                    <field name="passport_number"/>
+                                    <field name="nationality_id"/>
+                                    <field name="job_title"/>
+                                    <field name="allocation_id"/>
+                                    <field name="individual_visa_number"/>
+                                    <field name="agency_id"/>
+                                    <field name="status" widget="badge"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notes">
+                            <field name="notes" placeholder="Internal notes..."/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="manpower_main_visa_view_search" model="ir.ui.view">
+        <field name="name">manpower.main.visa.view.search</field>
+        <field name="model">manpower.main.visa</field>
+        <field name="arch" type="xml">
+            <search string="Main Visas">
+                <field name="visa_number"/>
+                <field name="establishment_number"/>
+                <field name="allocation_ids"/>
+                <filter string="Active" name="visa_active" domain="[('visa_state', '=', 'active')]"/>
+                <filter string="Expired" name="visa_expired" domain="[('visa_state', '=', 'expired')]"/>
+                <filter string="Cancelled" name="visa_cancelled" domain="[('visa_state', '=', 'cancelled')]"/>
+                <filter string="Completed" name="visa_completed" domain="[('visa_state', '=', 'completed')]"/>
+                <filter string="Allocations Need Review" name="needs_review" domain="[('allocations_reviewed', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="manpower_main_visa_action" model="ir.actions.act_window">
+        <field name="name">Main Visas</field>
+        <field name="res_model">manpower.main.visa</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="manpower_main_visa_view_search"/>
+    </record>
+</odoo>

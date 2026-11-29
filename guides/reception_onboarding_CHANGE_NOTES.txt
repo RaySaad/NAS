@@ -1,0 +1,38 @@
+BUILD 1.0.1 CORRECTIONS — 21 November 2026
+- Fixed Arabic PDF corruption by adding the standard Odoo article wrapper.
+- Added a visible Workers label, section and selection placeholder in English/Arabic.
+- Existing issued letters can be reprinted; their saved worker details remain unchanged.
+- Regression checks now exercise Odoo PDF preparation, including UTF-8 metadata.
+
+MANPOWER RECEPTION / ONBOARDING BUILD 1.0.0 — 21 November 2026
+
+New addons
+- Manpower Housing Reception: expected arrivals, exact-reference lookup,
+  supervisor receipt into assigned housing, protected receipt history and
+  internal HR notification. Existing audits are preserved.
+- Manpower Onboarding Operations: independent activity permissions, per-worker
+  results, native employee-field synchronization, medical result history,
+  Iqama-inferred medical pass and HR Manager exception reasons.
+- Clinic referral letters based on the supplied Templates.rar medical examples,
+  with four checkup types, worker snapshots and a configurable company stamp.
+- Arabic translations for the new screens, groups and validation messages.
+
+Workforce Foundation 19.0.1.3.0
+- Hide Generate Headcount after worker lines exist.
+- New headcounts receive an HC reference instead of the permanent title New.
+- Whitespace-only absence reasons are rejected.
+- Add a private housing-reception authorization token; direct housing edits
+  remain HR-only. Existing housing scope/cache invalidation remains intact.
+
+Preserved
+- Recruitment 19.0.4.1.1 source and existing Arabic translations unchanged.
+- Optional manpower_workforce_oca_naas adapter unchanged.
+- Existing employee records, onboarding activities and confirmed audits retained.
+- Existing bank accounts, salary distribution and payment trust settings retained.
+
+Deferred by agreed scope
+- Housing transfers and checkout.
+- Live occupancy dashboard and historical audit dashboard.
+- Naas pricing implementation pending clarification responses.
+
+See INSTALL_AND_TEST.txt for upgrade order, field mappings and local tests.

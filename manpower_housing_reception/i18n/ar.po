@@ -1,0 +1,272 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 19\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:108
+msgid "Housing receipts are retained for history."
+msgstr "تُحفظ سجلات استلام العمال بالسكن لأغراض التوثيق."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:115
+#: code:addons/manpower_housing_reception/models/reception.py:179
+#: model:ir.model,name:manpower_housing_reception.model_manpower_receive_worker
+#: model_terms:ir.ui.view,arch_db:manpower_housing_reception.reception_list
+#: model_terms:ir.ui.view,arch_db:manpower_housing_reception.reception_form
+#: model:ir.actions.act_window,name:manpower_housing_reception.receive_action
+#: model:ir.ui.menu,name:manpower_housing_reception.menu_receive
+msgid "Receive Worker"
+msgstr "استلام عامل"
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:95
+msgid "Reception records are created from arrived recruitment workers."
+msgstr "تُنشأ سجلات الاستلام من العمال الذين وصلوا عبر الاستقدام."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:102
+msgid "Use Receive Worker to record housing receipt."
+msgstr "استخدم استلام عامل لتسجيل الاستلام بالسكن."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:104
+msgid "Housing receipts cannot be changed. Use a separate transfer process."
+msgstr "لا يمكن تغيير سجلات الاستلام. استخدم إجراء نقل مستقلًا."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:114
+msgid "This worker is not eligible for initial housing receipt."
+msgstr "هذا العامل غير مؤهل للاستلام الأولي بالسكن."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:135
+msgid "Housing supervisor permissions required."
+msgstr "يلزم توفر صلاحية مشرف السكن."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:139
+#: code:addons/manpower_housing_reception/models/reception.py:61
+#: code:addons/manpower_housing_reception/models/reception.py:35
+msgid "Select active housing in an allowed company."
+msgstr "حدد سكنًا نشطًا في شركة مسموح بها."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:141
+msgid "You can receive workers only into your assigned housing."
+msgstr "يمكنك استلام العمال فقط في مواقع السكن المسندة إليك."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:144
+msgid "Enter the exact worker reference or border number."
+msgstr "أدخل الرقم المرجعي للعامل أو رقم الحدود بالكامل."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:150
+msgid ""
+"No unique eligible arrived worker was found. Check the reference with "
+"Recruitment."
+msgstr ""
+"لم يتم العثور على عامل واحد مستوفٍ لشروط الاستلام. تحقق من الرقم مع قسم "
+"الاستقدام."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:158
+msgid ""
+"The worker is not eligible for this housing. Already housed workers require "
+"a transfer."
+msgstr ""
+"العامل غير مؤهل للاستلام في هذا السكن. العمال المقيمون في سكن آخر يحتاجون "
+"إلى إجراء نقل."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:184
+msgid "Find and verify the worker before confirming receipt."
+msgstr "ابحث عن العامل وتحقق من هويته قبل تأكيد الاستلام."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:196
+msgid "Worker details changed. Find the worker again before receipt."
+msgstr "تغيرت بيانات العامل. ابحث عنه مجددًا قبل الاستلام."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:211
+msgid "Housing receipt: %(housing)s; received by %(user)s at %(time)s."
+msgstr "استلام بالسكن: %(housing)s؛ استلمه %(user)s في %(time)s."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:44
+msgid "Expected housing must belong to the employee company."
+msgstr "يجب أن يتبع السكن المتوقع شركة الموظف."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:164
+msgid "Use Find Worker to verify the worker identity."
+msgstr "استخدم البحث عن العامل للتحقق من هويته."
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:208
+msgid "Worker received into housing"
+msgstr "تم استلام العامل بالسكن"
+
+#. module: manpower_housing_reception
+#: code:addons/manpower_housing_reception/models/reception.py:209
+msgid ""
+"Received into %(housing)s by %(user)s at %(time)s. No approval is required."
+msgstr ""
+"تم الاستلام في %(housing)s بواسطة %(user)s في %(time)s. لا يلزم اعتماد "
+"إضافي."
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_incoming_worker__expected_housing_id
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_housing_reception__expected_housing_id
+msgid "Expected Housing"
+msgstr "السكن المتوقع"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,help:manpower_housing_reception.field_manpower_incoming_worker__expected_housing_id
+msgid ""
+"Planned destination only. Occupancy changes when housing confirms receipt."
+msgstr "وجهة مخططة فقط. يتغير عدد المقيمين عند تأكيد السكن استلام العامل."
+
+#. module: manpower_housing_reception
+#: model:ir.model,name:manpower_housing_reception.model_manpower_housing_reception
+msgid "Housing Worker Reception"
+msgstr "استلام العامل بالسكن"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_housing_reception__name
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_housing_reception__worker_id
+msgid "Worker"
+msgstr "العامل"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_housing_reception__worker_reference
+msgid "Worker Reference"
+msgstr "الرقم المرجعي للعامل"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_housing_reception__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_housing_reception__received_housing_id
+msgid "Received Housing"
+msgstr "السكن المستلم"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_housing_reception__received_by
+msgid "Received By"
+msgstr "استلمه"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_housing_reception__received_at
+msgid "Received At"
+msgstr "وقت الاستلام"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_housing_reception__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields.selection,name:manpower_housing_reception.selection__manpower_housing_reception__state__expected
+msgid "Expected"
+msgstr "متوقع"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields.selection,name:manpower_housing_reception.selection__manpower_housing_reception__state__received
+msgid "Received"
+msgstr "تم الاستلام"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_housing_reception__eligible
+msgid "Eligible"
+msgstr "مؤهل للاستلام"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_receive_worker__housing_id
+msgid "Housing"
+msgstr "السكن"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_receive_worker__lookup
+msgid "Exact Worker Reference or Border Number"
+msgstr "الرقم المرجعي للعامل أو رقم الحدود بالكامل"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_receive_worker__matched_name
+msgid "Matched Worker"
+msgstr "العامل المطابق"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_receive_worker__matched_reference
+msgid "Matched Reference"
+msgstr "الرقم المرجعي المطابق"
+
+#. module: manpower_housing_reception
+#: model:ir.model.fields,field_description:manpower_housing_reception.field_manpower_receive_worker__lookup_checked
+msgid "Lookup Checked"
+msgstr "تم التحقق من العامل"
+
+#. module: manpower_housing_reception
+#: model:ir.rule,name:manpower_housing_reception.reception_company
+msgid "Reception allowed companies"
+msgstr "الشركات المسموح بها للاستلام"
+
+#. module: manpower_housing_reception
+#: model:ir.rule,name:manpower_housing_reception.rule_reception_hr
+msgid "HR reception visibility"
+msgstr "عرض استلام العمال للموارد البشرية"
+
+#. module: manpower_housing_reception
+#: model:ir.rule,name:manpower_housing_reception.reception_supervisor
+msgid "Assigned housing receptions"
+msgstr "استلام العمال في المساكن المسندة"
+
+#. module: manpower_housing_reception
+#: model:ir.rule,name:manpower_housing_reception.rule_housing_recruitment
+msgid "Recruitment planned housing visibility"
+msgstr "عرض السكن المخطط للاستقدام"
+
+#. module: manpower_housing_reception
+#: model_terms:ir.ui.view,arch_db:manpower_housing_reception.receive_form
+msgid ""
+"Confirm only when the worker has physically arrived at this housing. "
+"Existing headcounts will not change."
+msgstr ""
+"أكد الاستلام بعد وصول العامل فعليًا إلى هذا السكن. لن تتغير كشوف الجرد "
+"الموجودة."
+
+#. module: manpower_housing_reception
+#: model_terms:ir.ui.view,arch_db:manpower_housing_reception.receive_form
+msgid "Find Worker"
+msgstr "البحث عن العامل"
+
+#. module: manpower_housing_reception
+#: model_terms:ir.ui.view,arch_db:manpower_housing_reception.receive_form
+msgid "Confirm Receipt"
+msgstr "تأكيد الاستلام"
+
+#. module: manpower_housing_reception
+#: model_terms:ir.ui.view,arch_db:manpower_housing_reception.receive_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: manpower_housing_reception
+#: model:ir.actions.act_window,name:manpower_housing_reception.expected_action
+#: model:ir.ui.menu,name:manpower_housing_reception.menu_expected
+msgid "Expected Arrivals"
+msgstr "الوصول المتوقع"
+
+#. module: manpower_housing_reception
+#: model:ir.actions.act_window,name:manpower_housing_reception.receipts_action
+#: model:ir.ui.menu,name:manpower_housing_reception.menu_receipts
+msgid "Housing Receipts"
+msgstr "سجل استلام العمال بالسكن"

@@ -1,0 +1,15 @@
+<odoo>
+    <menuitem id="manpower_recruitment_menu_root" name="Manpower Recruitment" sequence="35" groups="manpower_recruitment_group_user"/>
+
+    <menuitem id="manpower_recruitment_menu_operations" name="Operations" parent="manpower_recruitment_menu_root" sequence="10"/>
+    <menuitem id="manpower_main_visa_menu" name="Main Visas" parent="manpower_recruitment_menu_operations" action="manpower_main_visa_action" sequence="10"/>
+    <menuitem id="manpower_incoming_worker_menu" name="Incoming Workers" parent="manpower_recruitment_menu_operations" action="manpower_incoming_worker_action" sequence="20"/>
+    <menuitem id="manpower_pending_arrival_menu" name="Pending Arrivals" parent="manpower_recruitment_menu_operations" action="manpower_incoming_worker_pending_action" sequence="30"/>
+    <menuitem id="manpower_mofa_import_menu" name="MOFA PDF Imports" parent="manpower_recruitment_menu_operations" action="manpower_mofa_import_action" sequence="40"/>
+
+    <menuitem id="manpower_recruitment_menu_configuration" name="Configuration" parent="manpower_recruitment_menu_root" sequence="90" groups="manpower_recruitment_group_manager"/>
+    <menuitem id="manpower_recruitment_agency_menu" name="Agencies" parent="manpower_recruitment_menu_configuration" action="manpower_recruitment_agency_action" sequence="10"/>
+    <menuitem id="manpower_worker_assignment_menu" name="Assignment History" parent="manpower_recruitment_menu_configuration" action="manpower_worker_assignment_action" sequence="20"/>
+    <menuitem id="muqeem_import_menu" name="Muqeem Imports" parent="manpower_recruitment_menu_operations" action="muqeem_import_action" sequence="50"/>
+    <menuitem id="main_visa_pdf_import_menu" name="Main Visa PDF Imports" parent="manpower_recruitment_menu_operations" action="main_visa_pdf_import_action" sequence="15"/>
+</odoo>

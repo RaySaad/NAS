@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_housing_hr,manpower housing HR,model_manpower_housing_location,hr.group_hr_user,1,1,1,0
+access_housing_super,manpower housing supervisor,model_manpower_housing_location,manpower_workforce.group_manpower_housing_supervisor,1,0,0,0
+access_audit_hr,manpower audit HR,model_manpower_housing_audit,hr.group_hr_user,1,1,1,0
+access_audit_super,manpower audit supervisor,model_manpower_housing_audit,manpower_workforce.group_manpower_housing_supervisor,1,1,1,0
+access_audit_line_hr,manpower audit line HR,model_manpower_housing_audit_line,hr.group_hr_user,1,1,1,0
+access_audit_line_super,manpower audit line supervisor,model_manpower_housing_audit_line,manpower_workforce.group_manpower_housing_supervisor,1,1,1,0

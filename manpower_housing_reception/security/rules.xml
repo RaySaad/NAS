@@ -1,0 +1,6 @@
+<odoo>
+ <record id="reception_company" model="ir.rule"><field name="name">Reception allowed companies</field><field name="model_id" ref="model_manpower_housing_reception"/><field name="domain_force">[('company_id','in',company_ids)]</field></record>
+ <record id="rule_reception_hr" model="ir.rule"><field name="name">HR reception visibility</field><field name="model_id" ref="model_manpower_housing_reception"/><field name="groups" eval="[(4,ref('hr.group_hr_user'))]"/><field name="domain_force">[(1,'=',1)]</field></record>
+ <record id="reception_supervisor" model="ir.rule"><field name="name">Assigned housing receptions</field><field name="model_id" ref="model_manpower_housing_reception"/><field name="groups" eval="[(4,ref('manpower_workforce.group_manpower_housing_supervisor'))]"/><field name="domain_force">['|',('received_housing_id','in',user.sudo().manpower_housing_ids.ids),'&amp;',('state','=','expected'),('expected_housing_id','in',user.sudo().manpower_housing_ids.ids)]</field></record>
+ <record id="rule_housing_recruitment" model="ir.rule"><field name="name">Recruitment planned housing visibility</field><field name="model_id" ref="manpower_workforce.model_manpower_housing_location"/><field name="groups" eval="[(4,ref('manpower_recruitment.manpower_recruitment_group_user'))]"/><field name="domain_force">[(1,'=',1)]</field></record>
+ </odoo>

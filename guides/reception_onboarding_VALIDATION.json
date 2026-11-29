@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-21",
+  "odoo_runtime": "19.0+e-20251217",
+  "versions": {
+    "manpower_recruitment": "19.0.4.1.1",
+    "manpower_workforce": "19.0.1.3.0",
+    "manpower_workforce_oca_naas": "19.0.1.0.0",
+    "manpower_housing_reception": "19.0.1.0.0",
+    "manpower_onboarding_operations": "19.0.1.0.1"
+  },
+  "regression_tests": 21,
+  "failures": 0,
+  "errors": 0,
+  "python_files_parsed": 118,
+  "xml_files_validated": 29,
+  "translation_rows_parsed": 1002,
+  "arabic_locale_loaded": "ar_001",
+  "recruitment_baseline_unchanged": true,
+  "oca_adapter_unchanged": true,
+  "existing_workforce_arabic_unchanged": true,
+  "report_preview": "35 workers, 2 pages, Odoo PDF-prepared HTML rendered offline through wkhtmltopdf without forced encoding and visually inspected",
+  "local_odoo_instance_modified": false,
+  "remaining_acceptance": "Live UI workflow with the actual company stamp and locally installed third-party addons."
+}

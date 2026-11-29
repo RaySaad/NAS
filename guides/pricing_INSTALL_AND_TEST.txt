@@ -1,0 +1,71 @@
+MANPOWER PRICING LAB 0.2.0
+Odoo addon version 19.0.0.2.0 | 29 November 2026
+Author: Fakhraddin A. Sa'ad
+
+This build uses Naas approved calculation specification v1.0. It is still an
+internal testing app: customer quotations, commercial approvals, invoices,
+project locking and actual costing are not included.
+
+UPGRADE YOUR LOCAL TEST INSTALLATION
+1. Back up your local database and the current manpower_pricing addon folder.
+2. Replace ONLY manpower_pricing with the folder from this ZIP. Do not nest it
+   inside another manpower_pricing folder. Other manpower addons are unchanged.
+3. Restart Odoo. In Apps, find Manpower Pricing Lab and click Upgrade.
+4. Refresh the browser. The app version should be 19.0.0.2.0 and the By field
+   should show Fakhraddin A. Sa'ad.
+5. As Pricing Manager, create a NEW rate version effective 29 November 2026.
+   Review the default values, click Load Approved Country Schedule, then Freeze
+   for Testing. Select this new version on new test worksheets. Existing frozen
+   versions and historical calculations are preserved; they are not overwritten.
+
+WHAT CHANGED
+- Baladia Health Card option: SAR 100 per worker/month, inside the profit base.
+- Authorized monthly fee adjustment: Pricing Manager only, with mandatory reason
+  and system-recorded user/date. Included before profit; positive or negative.
+  A negative total cost base is rejected. Each calculation preserves its audit
+  details in immutable evidence. Clearing an adjustment also requires a reason.
+- All eleven named countries in the approved schedule load without duplicates.
+  Other countries use default ticket 2,500 and recruitment zero. A zero recruitment
+  fee displays an internal warning even where explicitly approved as zero.
+- Editing salary components switches to manual mode; gross becomes their sum.
+  Nationality changes preserve manual values. Reset Salary Breakdown restores
+  gross-led entry with food 300 for Philippines and 200 for other nationalities.
+- Updated Arabic labels/messages; obsolete pending-Naas notices removed from
+  new calculations. Historical saved warnings remain unchanged.
+- Raw decimal display shortened to six decimals; full calculation precision is
+  retained in evidence. Technical JSON evidence is shown only in developer mode.
+- Full-contract VAT is rounded on the full contract amount, matching workbook
+  row 85. With decimal lump-sum prices, this can differ by halalas from multiplying
+  the rounded monthly VAT by the number of months; this remains an estimate.
+
+LOCAL ACCEPTANCE CHECKS
+Use approved rates, annual leave 21, profit 10%, discount zero unless noted.
+1. Normal India Technician gross 1,000: unit 2,615 excluding VAT.
+2. O&M India Technician gross 1,500, quantity 5: unit 4,631; monthly including
+   VAT 26,628.25. Ordinary Saudization is not charged again.
+3. Case 10: Egypt, manual basic 3,000, food 200, housing 800, quantity 1,
+   insurance VIP. Unit 6,311; monthly including VAT 7,257.65.
+4. Case 11: Indonesia, gross 1,200, quantity 3, Baladia and Ordinary Saudization
+   checked, fee adjustment +150 with a reason. Unit 3,942; monthly including
+   VAT 13,599.90. Save, reopen and recalculate: adjustment must persist.
+5. Salary: start India gross 1,000; change basic to 1,000. Gross becomes 1,200
+   and read-only. Change nationality to Philippines: food remains 200. Reset:
+   food becomes 300 and gross-led entry returns.
+6. Pricing Tester cannot change fee adjustments, profit or discount. Manager can.
+   No user can forge adjustment audit fields or edit calculation history.
+7. Recalculate after changing an input: earlier History results stay unchanged.
+
+BENCHMARKS (unit excluding VAT; exact workbook inputs)
+01 2615 | 01B 2610 | 02 2567 | 03 2949 | 04A 2988 | 04B 3290
+05 2615 | 06 3959 | 07 4631 | 08 2746 | 09 3500 | 10 6311 | 11 3942 | 12 3577
+
+General Laborer cap remains a profession flag: tick only that profession.
+India/Bangladesh/Nepal cap gross at 800 unless Salary Cap Exception is granted.
+Pakistan is excluded. The pricing floor does not change employee salaries.
+
+VALIDATION
+27 automated Odoo tests pass, including all 14 Naas cases (unit, profit base,
+markup, monthly/contract totals and VAT), salary form onchanges, permissions,
+company isolation, frozen rates, Arabic labels and immutable history.
+Tests use a disposable database. Your running local database was not modified.
+Local visual acceptance remains required.

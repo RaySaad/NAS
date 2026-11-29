@@ -1,0 +1,15 @@
+<odoo>
+ <record id="paper_medical" model="report.paperformat"><field name="name">Manpower Medical A4</field><field name="format">A4</field><field name="orientation">Portrait</field><field name="margin_top">18</field><field name="margin_bottom">18</field><field name="margin_left">12</field><field name="margin_right">12</field><field name="dpi">90</field></record>
+ <record id="report_medical_referral" model="ir.actions.report"><field name="name">Medical Referral Letter</field><field name="model">manpower.medical.referral</field><field name="report_type">qweb-pdf</field><field name="report_name">manpower_onboarding_operations.medical_letter</field><field name="paperformat_id" ref="paper_medical"/></record>
+ <template id="medical_letter"><t t-call="web.html_container"><t t-foreach="docs" t-as="o"><div class="article" t-att-data-oe-model="o._name" t-att-data-oe-id="o.id" t-att-data-oe-lang="o.env.context.get('lang')"><div class="page" dir="rtl" style="font-family:Arial,sans-serif;font-size:14px;text-align:right;">
+ <h2 style="text-align:center;" t-out="o.company_name"/><h3 style="text-align:center;">طلب فحص طبي / Medical Request</h3>
+ <p>المرجع / Reference: <span dir="ltr" t-field="o.name"/> — التاريخ / Date: <span t-field="o.referral_date"/></p>
+ <p>السادة / <strong t-field="o.clinic_name"/> المحترمين</p><p>تحية طيبة وبعد،</p>
+ <p>نرجو إجراء الفحص التالي للعمال الواردة أسماؤهم أدناه:</p>
+ <p><strong>نوع الفحص / Examination:</strong> <span t-out="{'iqama':'إقامة / Iqama','driving':'رخصة قيادة / Driving Licence','baladiya':'بلدية / Baladiya','fitness':'لياقة طبية / Medical Fitness'}[o.examination_type]"/></p>
+ <table style="width:100%;border-collapse:collapse;table-layout:fixed;" border="1" cellpadding="7"><thead style="display:table-header-group;background:#eeeeee;"><tr><th style="width:6%;">#</th><th style="width:15%;">الرقم الوظيفي<br/>Reference</th><th style="width:29%;">الاسم<br/>Worker Name</th><th style="width:10%;">الجنس<br/>Gender</th><th style="width:20%;">رقم الإقامة<br/>Iqama</th><th style="width:20%;">رقم الحدود<br/>Border No.</th></tr></thead><tbody>
+ <tr t-foreach="o.line_ids" t-as="line" style="page-break-inside:avoid;"><td t-out="line_index + 1"/><td dir="ltr"><span t-field="line.worker_reference"/></td><td><span t-field="line.worker_name"/></td><td><span t-field="line.gender"/></td><td dir="ltr"><span t-field="line.iqama_number"/></td><td dir="ltr"><span t-field="line.border_number"/></td></tr>
+ </tbody></table>
+ <div style="page-break-inside:avoid;margin-top:24px;"><p>ولكم تحياتنا، إدارة الموارد البشرية</p><p>منشأ بواسطة / Prepared by: <span t-field="o.issued_by.name"/></p><p>الختم الرسمي / Official Stamp</p><img t-if="o.stamp" t-att-src="image_data_uri(o.stamp)" style="max-width:180px;max-height:110px;"/></div>
+ </div></div></t></t></template>
+ </odoo>

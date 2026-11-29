@@ -1,0 +1,10 @@
+<odoo>
+ <record id="privilege_manpower_operations" model="res.groups.privilege">
+  <field name="name">Manpower Operations</field>
+  <field name="category_id" ref="base.module_category_human_resources"/>
+ </record>
+ <record id="group_manpower_housing_supervisor" model="res.groups">
+  <field name="name">Manpower Housing Supervisor</field>
+  <field name="privilege_id" ref="privilege_manpower_operations"/>
+ </record>
+</odoo>
